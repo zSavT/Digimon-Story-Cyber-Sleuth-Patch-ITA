@@ -349,7 +349,7 @@ Ort: Süßwarenladen, Broadway – 3. Stock"
 403,,MetalGrey(B) Coperta,將毛毯交給機械暴龍獸(藍),,메탈그레이몬(청)에게 담요를 건네주자.,Decke zu MetalGreymon
 404,,Carillon per la ragazza,將音樂盒交給女孩,,여자아이에게 오르골을 건네주자.,Spieluhr zu Mädchen
 420,,Un Digimon da compagnia,愛不釋手的數碼寶貝,,애완 디지몬,Ein Digimon-Haustier
-421,,"Il mio Master mi ha sempre trattato bene.
+421,,"Il mio Tamer mi ha sempre trattato bene.
 Ma le cose sono cambiate... Perché?
 Per favore, aiutami! Sono così solo!","一直以來都很疼愛我的主人
 為什麼最近總是和我保持距離呢？
@@ -921,9 +921,9 @@ Luogo: Agenzia Investigativa Kuremi","【委託人】大耳獸
 【장소】쿠레미 탐정사무소","Klient: Terriermon
 Ort: Detektivbüro Kuremi"
 1483,,Trova il mangia-e-fuggi,查明吃霸王餐的犯人,,먹튀 범인을 알아내자.,Blitzesser finden
-1484,,Controlla Spostamento Digitale,前往Digital Shift的深處,,디지털 시프트 안쪽으로 나아가보자.,Digitale Verschiebung
+1484,,Controlla l'Anomalia Digitale,前往Digital Shift的深處,,디지털 시프트 안쪽으로 나아가보자.,Digitale Verschiebung
 1500,,"Mondo Parallelo, Ragazza & Destino: Fanatici",平行世界和少女和命運　狂熱的探求,,"병행세계와 소녀와 운명, 광신의 탐구",Schicksal aus d. Parallelwelt: Fanatiker
-1501,,"I Sette Grandi Demoni Digimon sono caduti...
+1501,,"I Seven Great Demon Lords sono caduti...
 Questo è l'inizio di un nuovo destino.
 Tutto è pronto... Vieni a trovarmi.","七大魔王的毀滅……
 就代表著嶄新命運的開端
@@ -1119,12 +1119,12 @@ Luogo: Broadway","【委託人】百老匯管理委員會
 【장소】브로드웨이","Klient: Management von Broadway
 Ort: Broadway"
 3003,,Chiedi a Broadway,在BW內打聽消息,,BW내에서 탐문 조사를 하자.,In Broadway fragen
-3004,,Investiga il K-Cafe,調查K-Cafe店內,,K-카페를 조사하자.,K-Café untersuchen
-3005,,Esplora il DigitalSpace,調查數碼空間內部,,디지털 스페이스를 조사하자.,Digitalraum erkunden
+3004,,Indaga al K-Cafe,調查K-Cafe店內,,K-카페를 조사하자.,K-Café untersuchen
+3005,,Esplora lo Spazio Digitale,調查數碼空間內部,,디지털 스페이스를 조사하자.,Digitalraum erkunden
 3060,,Piena Luce,白天的鐮鼬,,백주대낮의 카마이타치,Helllichter Tag
-3061,,"Un assassino invisibile è dilagante a Shinjuku.
+3061,,"Un aggressore invisibile imperversa a Shinjuku.
 Cattura il colpevole prima che succeda
-qualcosa di serio. Per favore!","新宿的白天出現了「看不見的開膛手」
+qualcosa di grave. Ti prego!","新宿的白天出現了「看不見的開膛手」
 希望可以在釀成大禍前逮捕犯人
 請你協助我",,"신주쿠 대낮에「보이지 않는 난도질범」이 나타났다.
 큰일이 벌어지기 전에 범인을 잡고 싶어.
@@ -1137,7 +1137,7 @@ Luogo: Shinjuku","【委託人】又吉
 【장소】신주쿠","Klient: Matayoshi
 Ort: Shinjuku"
 3063,,"Strano posto, Shinjuku",前往新宿內感受到異狀的地方,,신주쿠로 가서 이변을 느낀 장소로 가자.,Winkel von Shinjuku
-3064,,Controlla l'area per indizi,調查周圍有沒有其他線索,,그 외에 단서가 없는지 주변을 조사하자.,Nach Spuren suchen
+3064,,Cerca indizi nell'area,調查周圍有沒有其他線索,,그 외에 단서가 없는지 주변을 조사하자.,Nach Spuren suchen
 3065,,Rete Digitale,調查數碼網路世界內部,,디지털 네트워크 내를 조사하자.,Digitales Netzwerk
 3120,,Pentagramma in Mischia,人車分離五芒星,,스크램블 오망성,Diagonal-Pentagramm
 3121,,"La leggenda di ""Shibuya Hirasaka...""
@@ -1153,7 +1153,7 @@ Ort: Shibuya"
 3123,,Parla con il Club dell'Occulto,和在BW內的超自然研究社說話,,BW내에 있는 오컬트부와 대화를 하자.,Okkultisten prüfen
 3124,,Studentessa delle superiori,向謎樣女高中生搭話,,수수께끼의 여고생에게 말을 걸자.,Schülerin
 3180,,Mangiatore di Incubi,食夢錢仙,,꿈먹기 꾸벅씨,Albtraumfresser
-3181,,"La mia Digiline è strana... Continua
+3181,,"La mia DigiLine è strana... Continua
 a trasmettere senza che io faccia nulla.
 Per favore, trovane la causa!","我的數碼連線……好奇怪呀
 不是我的我……擅自發出了訊息
@@ -1185,7 +1185,7 @@ Luogo: Broadway","【委託人】超自然研究社社員‧芽衣
 Ort: Broadway"
 3243,,LDC ad Akihabara,在秋葉原蒐集Liviclu的情報,,아키하바라에서 리비크러의 정보를 모으자.,KLP in Akihabara
 3244,,LDC alla sala giochi,在秋葉原的電子遊樂場裡調查Liviclu,,아키하바라의 게임 센터에서 리비크러를 조사하자.,KLP in der Spielhalle
-3245,,Esplora il DigitalSpace,調查數碼空間內部,,디지털 스페이스 내를 조사하자.,Digitalraum erkunden
+3245,,Esplora lo Spazio Digitale,調查數碼空間內部,,디지털 스페이스 내를 조사하자.,Digitalraum erkunden
 3246,,Parla con il ragazzo,聽取青年的說明,,청년의 이야기를 들어보자.,Mit dem Jungen reden
 3300,,Notte dell'Enigma,虎哭之夜,,누에의 밤,Nacht des Mysteriums
 3301,,Aiuta mia sorella!,救救……我妹妹！,,여동생을… 구해줘!,Hilf meiner Schwester!
@@ -1196,9 +1196,9 @@ Luogo: Ueno","【委託人】政則
 Ort: Ueno"
 3303,,Incontra il cliente a Ueno,在上野和委託人見面,,우에노에서 의뢰인을 만나자.,Zum Klienten in Ueno
 3360,,I leggendari Buster di Nakano,中野都市傳說撲滅者,,나카노 도시전설 버스터스,Nakanos legendäre Jäger
-3361,,"Questo è un caso dalla direzione di Broadway. 
-Ci sono strane voci a Broadway. 
-Risolvile con questi ragazzi.","來自百老匯管理委員會的委託
+3361,,"Questo è un caso della direzione di Broadway.
+Girano strane voci a Broadway.
+Indaga insieme a questi ragazzi.","來自百老匯管理委員會的委託
 希望你能弄清楚在百老匯館內流傳的
 都市傳說的謠言……和他們一起",,"브로드웨이 관리조합에서 온 의뢰다.
 브로드웨이 관내에 퍼진 도시전설 소문…
@@ -1232,7 +1232,7 @@ Ort: Nakano-Broadway"
 3480,,Edificio Gatto Fantasma,亡靈怪貓大廈,,망령 괴묘 빌딩,Geisterkater-Haus
 3481,,"La sto cercando da così tanto tempo.
 La mia Miko... La mia povera gatta.
-Per favore, trovate Miko.","我一直在找呀
+Ti prego, trova Miko.","我一直在找呀
 我的“咪子”……
 請你幫忙尋找我的貓",,"계속 찾고 있었어.
 나의 ""미코""…
