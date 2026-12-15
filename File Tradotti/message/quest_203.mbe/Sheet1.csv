@@ -20,37 +20,37 @@ abergläubisch?"
 105,3006,,"Probabilmente non è niente.
 Torna qui così possiamo metterci già al lavoro.",別說傻話了，快點回來。,,바보 같은 말은 그만하고 돌아오도록,"Das hast du dir sicher eingebildet. Komm wieder
 her, damit wir uns an die Arbeit machen können."
-121,2001,,"(Dovrei vedere se c'è un nuovo caso da investigare...)",（去事務所接個委託好了……）,,(사무소에서 의뢰라도 받을까…),"(Ich sollte mal schauen, ob es einen neuen Fall
+121,2001,,(Dovrei vedere se c'è un nuovo caso da investigare...),（去事務所接個委託好了……）,,(사무소에서 의뢰라도 받을까…),"(Ich sollte mal schauen, ob es einen neuen Fall
 gibt, den ich bearbeiten kann ...)"
 201,3007,,"Ultimamente si è verificata una serie di incidenti
 davvero bizzarri a Shinjuku.",最近在新宿街頭發生了很奇妙的現象……,,최근 신주쿠에서 기묘한 현상이 일어나고 있어서 말이지,"In Shinjuku hat es in letzter Zeit eine Reihe von
 seltsamen Zwischenfällen gegeben."
-202,3007,,"Auto, alberi, esterni degli edifici, sono tutti fatti a pezzi.
-E con tagli netti, anche, come se qualcuno li avesse incisi con
-un coltello affilato.","車子和路樹、建築物的外牆等等遭到損壞。
+202,3007,,"Auto, alberi, facciate dei palazzi... sono tutti tagliati.
+E con tagli netti, per giunta, come se qualcuno li avesse incisi
+con un coltello affilatissimo.","車子和路樹、建築物的外牆等等遭到損壞。
 而且……切口就像用利刃切開一般乾淨俐落……",,"자동차나 가로수, 건물 외벽 같은 게 손상되어 있어
 그것도… 날붙이에 베인 것처럼 깨끗하게…","Autos, Bäume, Gebäudefassaden, sie alle werden
 zerschnitten. Und es sind glatte Schnitte, als ob
 jemand ein richtig scharfes Messer benutzt hat."
-203,3007,,"Per fortuna, finora nessuno si è fatto male a causa di questo.
-Al momento, si tratta solo di cercare di arginare il vandalismo
-di cui ci stiamo occupando qui.","因為還沒有路人受到傷害，所以說不上是很大的案子。
+203,3007,,"Per fortuna, finora non si è fatto male nessuno.
+Al momento, per noi si tratta solo di arginare
+questi atti di vandalismo.","因為還沒有路人受到傷害，所以說不上是很大的案子。
 案件內容最多也只到物品損壞為止。",,"아직 통행인에겐 피해가 없어서
 그렇게까지 큰 사건은 아니야. 입건도 기물파손 정도지","Zum Glück wurde dabei noch niemand verletzt.
 Vorerst geht es darum, der Zerstörungswut
 ein Ende zu bereiten."
-204,3007,,"Ma qui si danneggia roba di grosso calibro.
-Immagina se le persone iniziassero a essere prese di mira in un posto
-affollato come Shinjuku. Sarebbe un vero problema.","但是，這個現象連水泥外牆及車子都能破壞……
+204,3007,,"Ma qui vengono danneggiate cose belle robuste.
+Immagina se iniziassero a essere prese di mira le persone
+in un posto affollato come Shinjuku. Sarebbe un bel guaio.","但是，這個現象連水泥外牆及車子都能破壞……
 如果對象變成人類的話，會是件非常嚴重的事。
 畢竟新宿人潮眾多……",,"하지만 콘크리트 외벽이나 자동차에 손상을 입힐 정도의 현상이야…
 대상이 인간으로 바뀌면 엄청나게 큰일이라고
 아무래도 신주쿠는 사람이 많으니 말이지…","Aber es werden schwere Dinge beschädigt.
 Wenn jemand in einem Ballungsraum wie Shinjuku
 Menschen anvisiert, wäre das ein echtes Problem."
-205,3007,,"Finché non sappiamo chi c'è dietro a tutto questo,
-non possiamo prevedere cosa succederà dopo.
-E la polizia non si degnerà certo di alzare il culo e--","連原因都不清楚，所以也不知何時會出現犧牲者。
+205,3007,,"Finché non sappiamo chi c'è dietro,
+non possiamo prevedere cosa succederà.
+E la polizia non si degnerà certo di muoversi e--","連原因都不清楚，所以也不知何時會出現犧牲者。
 而警方目前也幾乎還沒開始進行調查——",,"원인을 모르는 이상 언제 희생자가 나올지 몰라
 경찰도 아직 거의 조사를 하지 않았지만―","Solange wir nicht wissen, wer dahintersteckt,
 wissen wir nicht, was als Nächstes geschieht.
@@ -70,9 +70,9 @@ wir sehen können, was sie aufgezeichnet hat."
 208,3007,,"Non vedo niente e, accidenti, non sento nemmeno
 niente al momento.",唉呀，我什麼都沒看見，也聽不到哦——,,"어이쿠, 난 못 봤어, 아무것도 못 들었다―","Ich sehe nichts und verdammt noch mal, ich höre
 auch nichts."
-209,3006,,"Non sembra che riesca a trovare nessuna delle vere e proprie scene
-del crimine... Anche se scommetterei che hai già controllato
-tutto da solo.","似乎沒有拍到現場的影片呢……
+209,3006,,"Non riesco a trovare nessuna delle vere scene del crimine...
+Anche se scommetto che hai già controllato
+tutto questo per conto tuo.","似乎沒有拍到現場的影片呢……
 不過，大叔你應該早就調查過這邊了吧……",,"현장을 포착한 영상은 없는 것 같군요…
 뭐, 이 정도는 아저씨도 이미 조사하셨겠지만…","Ich kann die tatsächlichen Tatorte anscheinend
 nicht finden ... Aber ich wette, dass du zumindest
@@ -85,8 +85,8 @@ Diamo un'occhiata.","唉呀……呵呵，找到有趣的影像了哦。
 겨우 수십 분 전 신주쿠의 영상인데… 우리 조수 군이 찍혀 있군","Ach, hihi, ich habe etwas Interessantes gefunden.
 Hier ist mein guter Hilfsdetektiv von vor Kurzem.
 Schauen wir uns das mal an."
-212,3007,,"Come se questo ci aiutasse.
-È dopo l'ultimo incidente.",要是等到發生案子才來查，那就太晚了啊。,,사건이 발생한 뒤에는 늦어,"Das hilft uns nicht. Das war nach dem letzten
+212,3007,,"Come se questo potesse aiutarci.
+È successivo all'ultimo incidente.",要是等到發生案子才來查，那就太晚了啊。,,사건이 발생한 뒤에는 늦어,"Das hilft uns nicht. Das war nach dem letzten
 Zwischenfall."
 251,3007,,"Aspetta, cos'era quel lampo di luce di adesso!?",……！？　剛才的閃光是怎麼回事？,,…!? 지금의 섬광은 뭐지?,"Moment, war das eben ein Lichtblitz?!"
 252,3006,,"Hmm... Potremmo avere un vero e proprio ""Kamaitachi"" tra le mani qui.",……嗯，這可能就是那個有名的“鐮鼬現象＂吧。,,"…흐음, 이건 그 유명한 ""낫 족제비 현상""일지도 모르겠군","Hm ... Vielleicht haben wir es mit einem echten
@@ -94,20 +94,20 @@ Zwischenfall."
 253,3006,,"Probabilmente ne hai sentito parlare prima dalle storie
 popolari, giusto?",你知道自古以來，有種鼬鼠的妖怪吧？,,옛날부터 전해져 내려오는 족제비의 모습을 한 요괴 이야기는 알고 있겠지?,"Ihr kennt sie wahrscheinlich aus Erzählungen,
 oder?"
-254,3006,,"I Kamaitachi sono spiriti di donnola con artigli affilati come una falce.","手為鐮刀狀的鼬鼠妖怪，
+254,3006,,I Kamaitachi sono spiriti di donnola con artigli affilati come una falce.,"手為鐮刀狀的鼬鼠妖怪，
 ——鐮鼬。",,"손이 낫의 형상을 한 족제비 요괴
 …낫 족제비","Kamaitachi sind Wieselgeister mit Klauen so
 scharf wie Sicheln."
-255,3006,,"Stando alle storie che si raccontano, attaccano le persone
-comparendo all'interno di un improvviso turbine,
-tagliando bruscamente la pelle della vittima al suo passaggio.","據說空氣中偶然產生的真空層，
+255,3006,,"Secondo le leggende, attaccano le persone
+apparendo in un turbine improvviso,
+ferendo la vittima con tagli netti al loro passaggio.","據說空氣中偶然產生的真空層，
 會變得像刀刃一樣傷害皮膚……",,"공기 중에 우발적으로 발생하는 진공이
 칼날처럼 피부를 상처입히는 것에 의해 일어난다고 하지만…","In den Geschichten greifen sie Leute an, indem sie
 plötzlich in einem Wirbelsturm erscheinen und dann
 die Haut des Opfers aufschneiden."
-256,3006,,"Quello che probabilmente succede davvero è che quando la pelle delle persone
-diventa molto secca, può essere tagliata da piccole rocce spinte dal vento...
-o almeno, così pensavamo.","但實際上似乎是皮膚乾燥時，
+256,3006,,"Ciò che probabilmente accade davvero è che, con la pelle
+molto secca, i piccoli detriti spinti dal vento possano tagliarla...
+o almeno, così si pensava.","但實際上似乎是皮膚乾燥時，
 被風吹來的小石子割傷皮膚。
 ……就只是這樣而已。",,"실제로는 피부가 건조할 때
 바람에 날려온 작은 돌이 피부를 상처입힌다
@@ -130,15 +130,15 @@ Forse il vento in qualche modo, o una lama...","嗯～先不管妖怪的說法�
 바람이나 진공 칼날이라는 건 빛을 반사시키지 않잖아?","Wenn wir die Ammenmärchen mal kurz vergessen ...
 Wir wissen, dass das Licht reflektiert wurde.
 Vielleicht hat der Wind oder eine Klinge ..."
-260,3006,,"O forse qualcos'altro completamente...
-Chi lo sa? Ma quella luce ha decisamente sfiorato
-da vicino la tua testa in quel filmato.","也許……是其他的東西呢。
+260,3006,,"O forse tutt'altro...
+Chi lo sa? Ma in quel filmato, quella luce
+ha sfiorato la tua testa davvero da vicino.","也許……是其他的東西呢。
 從畫面來看，閃光似乎是從你的頭上閃過去的。",,"또 다른 무언가… 일지도 모르겠군요
 영상으로 확인한 결과 섬광은 네 머리 위를 스쳐간 듯하다","Oder vielleicht etwas ganz anderes ... Wer weiß?
 Aber das Licht kam deinem Kopf in dem Video
 wirklich sehr nah."
-261,3006,,"Se non avessi sentito niente di ""ominoso"" laggiù,
-avremmo potuto vedere la tua testa staccarsi dalle spalle.","如果你沒有查覺到你說的“妖氣＂的話，
+261,3006,,"Se non avessi avvertito qualcosa di ""sinistro"" laggiù,
+avremmo potuto vedere la tua testa rotolare via dalle spalle.","如果你沒有查覺到你說的“妖氣＂的話，
 你的頭說不定就變成了兩半呢。",,"네가 말한 ""요기""를 깨닫지 못했더라면
 머리가 두 동강이 났을지도 모르겠군","Wenn du nicht etwas „Ominöses“ gespürt hättest,
 hätten wir vielleicht gesehen, wie du einen Kopf
@@ -163,18 +163,18 @@ Tu vai ancora a Shinjuku, giusto? Fai attenzione lì fuori.","我們也會繼續
 你要去新宿對吧？　小心點啊。",,"우리도 조사는 계속할 거야
 너는 신주쿠로 갈 거지? 조심해라","Wir werden von hier aus auch ermitteln.
 Du gehst nach Shinjuku, ja? Sei vorsichtig."
-291,2001,,"C'è una sottile linea che scorre qui che sembra un segno di bruciatura...",有條細長、像燒焦痕跡的線……,,가늘고 눌은 자국 같은 선이 이어져 있다,"Hier verläuft eine dünne Linie, die wie eine
+291,2001,,C'è una sottile linea che scorre qui che sembra un segno di bruciatura...,有條細長、像燒焦痕跡的線……,,가늘고 눌은 자국 같은 선이 이어져 있다,"Hier verläuft eine dünne Linie, die wie eine
 Brandspur aussieht ..."
-292,2001,,"Aspetta, un'ustione?",……燒焦的痕跡？,,…눌은 자국?,"Moment, eine Brandspur?"
+292,2001,,"Aspetta, un segno di bruciatura?",……燒焦的痕跡？,,…눌은 자국?,"Moment, eine Brandspur?"
 301,3006,,"Hai trovato una macchia bruciata, dici...? Mmm...
 Qualcos'altro di notevole che hai trovato lì?","有燒焦的痕跡……？
 嗯……還有其他線索嗎？",,"눌은 자국이 있었다고…?
 흐음… 뭔가 다른 단서는 없었나?","Du hast also eine verbrannte Stelle gefunden? Hm.
 Hast du noch etwas Interessantes gefunden?"
-302,3006,,Cosa c'è che non va? Senti di nuovo qualcosa di strano?,"嗯？　怎麼了？
+302,3006,,Che succede? Senti di nuovo qualcosa di strano?,"嗯？　怎麼了？
 又有妖氣嗎？",,"음? 왜 그러지?
 또 요기가 느껴지나?",Was ist los? Kommt dir wieder etwas komisch vor?
-303,3006,,"Un lampo di sole si è riflesso su una finestra e ti ha accecato? Mmm...","只是被窗戶反射的太陽光閃到眼睛而已？
+303,3006,,Un lampo di sole si è riflesso su una finestra e ti ha accecato? Mmm...,"只是被窗戶反射的太陽光閃到眼睛而已？
 嗯……",,"햇빛이 창문에 반사돼서 눈이 부셨던 것뿐이라고?
 ……흐음…","Plötzlich wurde Sonnenlicht in einem Fenster
 reflektiert und du konntest nichts sehen? Hm ..."
@@ -185,8 +185,8 @@ Immagino stia cercando qualcosa.","喔，開始動了。
 好像開始調查什麼了。",,"옷, 움직이기 시작했다
 뭔가를 조사하기 시작했군","Ach, warte, jetzt bewegt sie sich wieder.
 Sie schaut wohl gerade etwas nach."
-307,3007,,"Haha, quando è così, si perde nel suo mondo.
-È inutile provare a parlarle. Sembra che ci starà ancora per un po'.","哈哈，小杏一旦變成這樣講什麼都沒用。
+307,3007,,"Haha, quando fa così, si perde nel suo mondo.
+È inutile provare a parlarle. Sembra che ne avrà ancora per un po'.","哈哈，小杏一旦變成這樣講什麼都沒用。
 這下子可能會花一點時間呢。",,"하핫, 이렇게 된 쿄짱은 무슨 말을 해도 소용없어
 이건 좀 시간이 걸릴 것 같군","Haha, wenn sie so ist, ist sie in ihrer eigenen
 kleinen Welt. Man kann nicht mit ihr reden.
@@ -236,8 +236,8 @@ incidente davvero bizzarro.","你知道對講機大樓嗎？
 영국 런던에 건설 중인 초고층 빌딩에서 기묘한 사건이 일어났다","Hast du schon mal von dem „Walkie-Talkie“-Gebäude
 gehört? Das ist ein Wolkenkratzer in London.
 Da gab es einen sehr bizarren Zwischenfall."
-357,3006,,"Fondamentalmente, c'erano auto parcheggiate nelle vicinanze che
-misteriosamente avevano parti fuse e deformate.","停在那棟大樓附近的多數車輛，
+357,3006,,"In pratica, le auto parcheggiate lì vicino
+avevano misteriosamente parti fuse e deformate.","停在那棟大樓附近的多數車輛，
 車體有一部分變形，變得殘缺不堪。",,"그 빌딩 근처에 세워져 있던 많은 차량의 일부가
 변형돼서 엉망진창이 되어 버렸지","In der Nähe waren Autos geparkt. Mysteriöserweise
 wurden diese Autos teilweise geschmolzen und
@@ -336,11 +336,12 @@ di finta rete.","這樣一來，點和點藉由閃光連結的瞬間，
 그건 실제와 유사한 네트워크 회선이 되지","Wenn das stimmt, entsteht eine Verbindung zum
 Ursprung, sobald der Strahl auf etwas auftrifft.
 So entsteht eine Art Netzwerk."
-375,3006,,"Ecco cosa dovrebbe renderti possibile Connetterti Saltandoci dentro.",也就是說，能夠使用登入跳躍。,,즉 커넥트 점프가 가능하다는 얘기다,"Das sollte es dir ermöglichen, damit deinen
+375,3006,,"È questo che dovrebbe permetterti
+di usare il Salto di Connessione per entrarci.",也就是說，能夠使用登入跳躍。,,즉 커넥트 점프가 가능하다는 얘기다,"Das sollte es dir ermöglichen, damit deinen
 Verbindungssprung zu benutzen."
-376,3006,,"So che sembra folle, ma sei facilmente la persona
-più fortunata che io abbia mai conosciuto. Puoi farcela!
-Fidati di te stesso e affronta questa cosa a testa alta!","不用擔心，你的好運遠遠勝過於我的推理，
+376,3006,,"So che sembra folle, ma sei senza dubbio la persona
+più fortunata che abbia mai conosciuto. Puoi farcela!
+Fidati di te stesso e affronta la cosa di petto!","不用擔心，你的好運遠遠勝過於我的推理，
 你就帶著自信去挑戰吧！",,"뭘, 네 운은 내 추리의 예상을 아득히 능가하고 있다
 자신을 갖고 도전해라!","Ich weiß, es klingt verrückt, aber du bist so ein
 Glückspilz. Du schaffst das! Du musst
@@ -367,13 +368,13 @@ di un certo paese.","你不是軍方的人嗎？
 Ich bin ein Digimon mit optischen Waffen und bin
 aus dem Militär eines bestimmten Lands desertiert."
 403,4860,,"Sono stato sviluppato e addestrato per essere un'arma capace
-di attaccare il mondo reale direttamente dal Cyberspazio.","為了把從電腦空間「直接」攻擊現實世界一事化為可能，
+di attaccare il mondo reale direttamente dallo Spazio Cibernetico.","為了把從電腦空間「直接」攻擊現實世界一事化為可能，
 我被研發出來並接受訓練。",,"전뇌공간에서 현실 세계로
 「직접」공격이 가능하도록 개발되어 훈련받았지","Ich wurde als Waffe entwickelt und trainiert, um
 die echte Welt direkt vom Cyberspace aus
 anzugreifen."
-404,4860,,"Ma lo odiavo. Odiavo essere inutile per loro per qualsiasi
-altro scopo al di fuori di quello.","但是我討厭自己只是個武器，
+404,4860,,"Ma lo odiavo. Odiavo non avere per loro
+alcun altro valore al di fuori di quello.","但是我討厭自己只是個武器，
 沒有自我價值。",,"하지만 나는 병기로밖에
 내 가치가 없는 게 싫었다","Aber ich habe es gehasst. Es war mir zuwider, dass
 ich keinen anderen Zweck hatte und
@@ -384,7 +385,7 @@ perciò sono scappato.","我也最討厭把我當作武器的軍方，
 그래서 도망쳐 나왔다","Und ich hasse alle in der Armee, die mich nur wie
 eine Waffe behandeln. Also bin ich weggelaufen."
 406,2001,,?,？？,,??,?
-407,4860,,"Ti stai chiedendo perché stavo attaccando la città?",你說……為什麼攻擊街上？,,왜 거리를 공격하고 있었냐… 고?,"Du fragst dich, warum ich die Stadt angegriffen
+407,4860,,Ti stai chiedendo perché stavo attaccando la città?,你說……為什麼攻擊街上？,,왜 거리를 공격하고 있었냐… 고?,"Du fragst dich, warum ich die Stadt angegriffen
 habe?"
 408,4860,,"Ma stavo solo esercitando le mie tecniche sulla rete
 per trovare qualcos'altro che potessi fare, tutto qui.","我只是想在網路上尋找自己還能做什麼事，
@@ -398,13 +399,13 @@ senza che me ne accorgessi nemmeno?","這樣啊，我的技能也無意識地
 닿아 버렸던 건가","... Ach, meine Laser haben Ziele in der echten
 Welt getroffen, ohne dass ich es gemerkt habe?"
 410,4860,,Mi dispiace.,那真是對不起。,,그건 미안했다,Das tut mir leid.
-411,4860,,"Ahahahah... Per quanto ci provi, non importa quanto scappi,
-alla fine sono solo una vecchia arma meschina...","呵呵，哈哈哈。就算從軍方那裏逃出來，
+411,4860,,"Ahahahah... Per quanto ci provi, per quanto scappi,
+alla fine non sono altro che una miserabile arma...","呵呵，哈哈哈。就算從軍方那裏逃出來，
 我能做的還是只有作為一種“武器＂進行攻擊啊。",,"……후후, 하하하. 군대에서 도망쳐 나왔다 한들
 내가 할 수 있는 건 기껏해야 ""병기""로서의 공격뿐이었던 건가","Hahahaha ... Egal, was ich versuche oder wie weit
 ich weglaufe, am Ende bin ich doch nur
 eine fiese Waffe ..."
-412,4860,,"Ho torto? Perché se fossi stata una vera arma,
+412,4860,,"Mi sbaglio? Perché se fossi stato una vera arma,
 ci sarebbero state delle vittime?","……什麼？　不是這樣嗎？
 如果是武器的話，應該會出現更多犧牲者？",,"…뭐? 아니라는 거냐?
 병기였다면 희생자가 더 나왔을 거라고?","Das stimmt nicht? Denn wenn ich wirklich eine
@@ -430,11 +431,11 @@ Sei davvero solo un cane del governo!","你……果然是政府的走狗嗎！
 你竟敢騙我！",,"너… 역시 정부의 개였던 건가!
 날 속였구나!","Ich wusste es! Du hast mich angelogen!
 Du steckst mit der Regierung unter einer Decke!"
-418,4860,,"Te la farò pagare, lurido voltafaccia!","絕不原諒！　我絕不原諒你！
+418,4860,,"Me la pagherai, lurido doppiogiochista!","絕不原諒！　我絕不原諒你！
 你是想對我用柔情攻勢吧……！",,"용서하지 않아! 용서하지 않겠어!
 날 회유하려 했겠다…!","Dafür wirst du zahlen, du hinterhältiger Abschaum!"
-419,4860,,"Se sei così disperato da farmi di nuovo un'arma,
-allora ti darò quello che vuoi e anche di più!","如果你那麼想讓我變回武器，
+419,4860,,"Se ci tieni tanto a ridurmi di nuovo a un'arma,
+allora ti accontenterò e anche di più!","如果你那麼想讓我變回武器，
 那我就如你所願！",,"그렇게 나를 병기로 되돌리고 싶다면
 그렇게 되어주마!","Wenn du mich unbedingt wieder als Waffe einsetzen
 willst, werde ich es dir zeigen!"
@@ -442,8 +443,8 @@ willst, werde ich es dir zeigen!"
 451,4860,,Basta... Basta così.,"……
 這樣就夠了。",,"………
 이걸로 됐어",Das ... Das reicht.
-452,4860,,"Capisco. Non sono altro che un'arma da sparare.
-Lo so ora, dopo aver combattuto contro di te.","我果然……是個武器。
+452,4860,,"Capisco. Non sono altro che un'arma fatta per sparare.
+Ormai lo so, dopo aver combattuto contro di te.","我果然……是個武器。
 和你戰鬥後我明白了。",,"역시, 나는 병기야
 너와 싸워보고 알았다","Ich verstehe. Ich bin nur eine Waffe, die
 abgefeuert wird. Das weiß ich jetzt, nachdem ich
@@ -453,7 +454,7 @@ Allora vorrei non essere mai stato creato...","如果不能作為武器存在的
 那麼……我還是消失的好……",,"병기로밖에 존재할 수 없다면
 나는… 없어지는 편이 나아…","Aber wenn das mein Leben sein soll ...
 Wünschte ich, man hätte mich nie erschaffen ..."
-501,3007,,"Quindi era un Digimon programmato
+501,3007,,"Quindi era un programma Digimon creato
 da un esercito straniero, eh?",是別國軍隊製造的程式數碼寶貝嗎？,,……다른 나라의 군이 만든 프로그램 디지몬인가,"Das war also ein Programm-Digimon, das von einem
 ausländischen Militär erschaffen wurde, was?"
 502,3007,,"Mi dispiace di aver interrotto la vostra conversazione, allora.
@@ -467,7 +468,7 @@ gewonnen und ich habe es vermasselt."
 但是變得很糟糕呢。",,"뭐, 덕분에 사건은 해결되겠지만…
 그나저나 곤란하게 됐군","Wenigstens hat die Sache nun ein Ende, auch wenn
 es ein unschönes Ende ist ..."
-505,3006,,"È davvero successo. Ora è diventata una situazione seria.",確實變得很糟糕呢。,,곤란하게 됐군요,"Das hat es wirklich. Jetzt ist es eine ernste
+505,3006,,"Già, è finita così. E ora è diventata una faccenda seria.",確實變得很糟糕呢。,,곤란하게 됐군요,"Das hat es wirklich. Jetzt ist es eine ernste
 Situation."
 506,3006,,"Voglio dire, non solo hai trovato un'arma militare top secret,
 ma l'hai anche, beh... distrutta.","不只發現了軍隊的秘密武器，
@@ -496,8 +497,8 @@ non dovresti sentirti in colpa.","唉呀，就算這變成第三次世界大戰�
 만에 하나 제3차 세계대전의 방아쇠가 된다고 해도 말이지","Aber glaube nicht, dass das deine Schuld ist!
 Selbst wenn deshalb der 3. Weltkrieg ausbricht,
 sollest du dich nicht schuldig fühlen."
-510,3007,,"Ahahah! Oh, Kyo, se non sapessi che sei meglio di così,
-penserei che tu stia facendo sul serio.","哈哈哈！　開玩笑的。
+510,3007,,"Ahahah! Oh, Kyo, se non ti conoscessi bene,
+penserei che tu stia dicendo sul serio.","哈哈哈！　開玩笑的。
 真是的，由小杏來說還真聽不出是玩笑呢。",,"하하하! 농담이야
 정말이지 쿄짱이 말하면 농담으로 안 들린다고","Hahaha! Ach, Kyo, wenn ich dich nicht so gut
 kennen würde, würde ich denken, dass du es
@@ -519,34 +520,34 @@ non saresti qui a parlare con noi ora.","一種是普通的邁射，一種是「
 stattdessen ein Phononenmaser, würdest du, äh,
 nicht hier stehen und mit uns reden."
 515,3006,,"Ho rilevato fluttuazioni nelle Onde Digitali,
-che mi hanno subito fatto determinare che stavano funzionando
-come sostituto di un maser.","雖然因為周圍稍微檢測到數碼波的變化，
+il che mi ha fatto capire subito che stavano fungendo
+da sostituto per un maser.","雖然因為周圍稍微檢測到數碼波的變化，
 我就馬上判斷那是以數碼波代替的邁射……",,"주위에서 디지털 웨이브의 증감을 어렴풋이 감지했으니까
 바로 디지털 웨이브를 대체로 쓴 메이저라고 판단했지만…","Bei den digitalen Wellen habe ich Schwankungen
 festgestellt, woraus ich sofort schloss, dass sie
 ein Maser-Ersatz waren."
-516,3006,,"Tuttavia, c'era anche la possibilità che invece di microonde venissero
-sostituite, che potessero essere state onde ultrasoniche.","其實，理論上不只是微波，
+516,3006,,"Tuttavia, c'era anche la possibilità che, anziché le microonde,
+fossero state sostituite con onde ultrasoniche.","其實，理論上不只是微波，
 也有可能是用超音波代替。",,"사실 이론상으로는 마이크로파 뿐만이 아니라
 초음파 대체도 가능할 거다","Es hätte aber auch sein können, dass sie statt
 Mikrowellen Ultraschallwellen ersetzten."
-517,3006,,"Invece di fare affidamento sui fotoni, i maser fononici,
-come il nome implica, fanno affidamento su fononi amplificati,
-il che rende le loro proprietà fondamentalmente diverse.","聲子邁射不是用光子，
+517,3006,,"Invece di basarsi sui fotoni, i maser fononici,
+come dice il nome, si basano su fononi amplificati,
+il che conferisce loro proprietà del tutto diverse.","聲子邁射不是用光子，
 而是增加聲子的震動，
 性質上和使用微波的邁射完全不同。",,"포논 메이저는 광자가 아니라 음향양자를
 증폭 발진시킨 것으로, 마이크로파를 사용한
 메이저와는 근본적으로 다르다","Phononenmaser setzen, wie der Name sagt, auf
 verstärkte Phononen statt auf Photonen. Dadurch
 sind ihre Eigenschaften völlig anders."
-518,3006,,"Se ti fossi trovato di fronte a un maser fononico lì dietro,
-probabilmente non saresti stato in grado di usarlo come una normale
-linea di rete e Salto di Connessione.","要是聲子的話就不可能建構起網路線路，
+518,3006,,"Se lì avessi avuto davanti un maser fononico,
+probabilmente non avresti potuto usarlo come una normale
+linea di rete per il Salto di Connessione.","要是聲子的話就不可能建構起網路線路，
 也無法進行登入跳躍吧。",,"음향양자로는 네트워크 회선을 구축하지 못하니
 커넥트 점프는 불가능했겠지","Wenn es sich um einen Phononenmaser gehandelt
 hätte, hättest du ihn eher nicht wie ein normales
 Netzwerk mit einem Verbindungssprung benutzen können."
-519,3006,,"Ora capisci quanto sei fortunato?",唉呀，真的是，你運氣真的很好——,,"정말이지, 운이 좋다니까―","Verstehst du jetzt, was für ein Glückspilz du
+519,3006,,Ora capisci quanto sei fortunato?,唉呀，真的是，你運氣真的很好——,,"정말이지, 운이 좋다니까―","Verstehst du jetzt, was für ein Glückspilz du
 bist?"
 520,3007,,"Hai fatto un ottimo lavoro oggi, giovanotto.",你也很辛苦啊。,,너도 고생했네,"Du hast heute gute Arbeit geleistet, Jungspund."
 521,3007,,"Ma è proprio a questo che serve la gioventù, quindi continua così!","不過，話說少時不努力，老大徒傷悲嘛。
