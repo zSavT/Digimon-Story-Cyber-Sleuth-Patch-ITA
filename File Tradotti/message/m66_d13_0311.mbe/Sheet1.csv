@@ -9,7 +9,7 @@ wieder an den gleichen Ort zurück."
 4,1805,,"È come se qualcosa ci impedisse
 di proseguire.",簡直就像……不想讓我們前進啊。,,마치 우리를 앞으로 보내지 않으려는 것처럼 말이지…,"Es ist, als ob uns etwas davon abhält,
 weiterzukommen."
-5,1805,,"Hm... capisco.",……嗯，原來如此啊。,,"……흐음, 과연","Hm ... Verstehe."
+5,1805,,Hm... capisco.,……嗯，原來如此啊。,,"……흐음, 과연",Hm ... Verstehe.
 6,1805,,"Qualcuno, da qualche parte, sta manomettendo i dati
 topografici e ha modificato l'intera area.","好像是有某人，對這一帶的地形資料下手，
 把整個區域都做了修改。",,"어딘가의 누군가가 이 일대의 지형 데이터에 손을 써서
@@ -21,7 +21,7 @@ non ha il pieno controllo, ma è sufficiente per fermarci.","雖然這裡不是�
 우리들의 발목을 잡는 정도론 충분하다는 거지","Wir sind nicht im Cyberspace, also hat die Person
 nicht die völlige Kontrolle, aber es genügt, um
 uns aufzuhalten."
-8,1805,,Mi viene in mente solo una persona...,能做到這種事的人，十之八九──,,이런 짓이 가능한 건 십중팔구――,"Da fällt mir nur eine Person ein ..."
+8,1805,,Mi viene in mente solo una persona...,能做到這種事的人，十之八九──,,이런 짓이 가능한 건 십중팔구――,Da fällt mir nur eine Person ein ...
 9,1392,,Ryuji.,……是龍司吧。,,류지네…,Ryuji.
 10,1805,,Esatto.,就是這樣。,,그런 셈이지,Genau.
 11,1805,,"Ricambiamo il favore. Sai cosa intendo, vero?","我們也來回敬他一下吧。
@@ -49,7 +49,7 @@ da qualche parte nel Cyberspazio.","看來，他是從某處的電腦空間
 登入這場所，並設下了機關。",,"아무래고 그 녀석은 어딘가의 전뇌공간에서 이 장소에
 접속해서 장치를 설치한 모양이야","Er greift wohl irgendwo im Cyberspace auf diesen
 Ort zu."
-901,1805,,"È possibile solo perché qui è avvenuto un Spostamento Digitale.
+901,1805,,"È possibile solo perché qui è avvenuto un'Anomalia Digitale.
 Ma ora che conosco il trucco, la vittoria è nostra.","正因為這空間發生了DigitalShift，才能辦到啊。
 但知道手法後，我就有辦法了。",,"디지털 시프트한 이 공간이기 때문에 가능한 일이지.
 하지만 수법을 알았으니 이긴 거나 다름없어","Wahrscheinlich, weil hier die digitale Verschiebung
@@ -59,6 +59,6 @@ e disattiverò la sua trappola.","反向入侵他所在的電腦空間，
 解除這裡的機關吧！",,"그 녀석이 있는 전뇌공간을 역해킹해서
 이곳에 걸린 장치를 해제하는 거야","Ich werde seinen Cyberspace zurückhacken und
 seiner kleinen Falle ein Ende bereiten."
-903,1805,,"Non preoccuparti. So il fatto mio!","你安心啦。
+903,1805,,Non preoccuparti. So il fatto mio!,"你安心啦。
 現在的我，還算有點強喔……",,"안심해라.
 지금의 난 제법 강하니까 말이지","Keine Sorge. Ich weiß, was ich tue!"
