@@ -1,5 +1,5 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
-100,4046,,"Ah, tu... Sei il detective che ha preso il mio caso?
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+100,4046,,"Ah, tu... Sei il detective che ha accettato il mio caso?
 Piacere di conoscerti.","啊，你是……接下委託案的偵探大人吧。
 請多多指教。",,"어머, 당신… 의뢰를 받아준 탐정님이군요
 잘 부탁해요","Du da ... Du bist der Detektiv, der sich um
@@ -14,7 +14,7 @@ Vorrei che scoprissi il motivo di questo, per favore.","我兒子直也……今
 그 이유를 물어봐도 알려주지 않고…","Mein Sohn, Naoya ... Er ist in der neunten Klasse.
 Aber er weigert sich, zur Schule zu gehen.
 Ich möchte, dass du den Grund herausfindest."
-102,4046,,"Ultimamente non fa altro che starsene in quelle chat room di Internet.",他最近似乎沈迷於網路上的聊天室。,,"최근엔 줄곧 인터넷 채팅 방에
+102,4046,,Ultimamente non fa altro che starsene in quelle chat room di Internet.,他最近似乎沈迷於網路上的聊天室。,,"최근엔 줄곧 인터넷 채팅 방에
 빠져 있는 것 같아요","In letzter Zeit hält er sich nur noch in
 Chaträumen im Internet auf."
 103,4046,,"E poi c'è questa ragazza Athena che ha incontrato lì...
@@ -145,11 +145,11 @@ una ragazza di nome ""Athena"". Connettersi al sito di chat?","繭居族少年�
 채팅 사이트에 접속하시겠습니까?","Die Mutter eines jungen Nerds hat dich gebeten,
 Nachforschungen über „Athena“ anzustellen.
 Willst du dich mit der Chatseite verbinden?"
-201,2001,,"Sì. No.","是
+201,2001,,Sì. No.,"是
 否",,"네
 아니오","Ja.
 Nein."
-202,2001,,"Hai inserito l'ID e la password di Naoya nel sito di chat che usa.","在「直也」使用的聊天網站中
+202,2001,,Hai inserito l'ID e la password di Naoya nel sito di chat che usa.,"在「直也」使用的聊天網站中
 輸入了他的聊天帳號和密碼。",,"「나오야」가 이용하고 있다는 채팅 사이트에
 채팅 ID와 패스워드를 입력했다","Du gibst Naoyas Namen und Passwort auf der
 Chatseite ein, die er benutzt."
@@ -362,7 +362,7 @@ Ti odio, come osi fare del male a Naoya in quel modo!","我才不要！直也要
 나는 나오야의 마음을 상처입히려 하는 네가 싫어!","Nein! Naoya wäre sehr wütend, wenn er das wüsste.
 Ich hasse dich. Wie kannst du Naoya nur
 so wehtun!"
-404,1747,,"No... non mi importa. Non voglio sentire quali sono le tue ragioni!","不要……我什麼都不想聽。
+404,1747,,No... non mi importa. Non voglio sentire quali sono le tue ragioni!,"不要……我什麼都不想聽。
 你的理由跟我無關！",,"싫어… 아무것도 듣고 싶지 않아
 네 사정 같은 거 어찌됐든 상관없어!","Nein ... Ist mir egal. Ich will deine Gründe nicht
 hören!"
@@ -450,7 +450,7 @@ Farò del mio meglio per incoraggiarlo anch'io.","直也他一定願意敞開心
 Ich werde mein Bestes tun, ihn dazu
 zu ermuntern."
 461,1747,,"Oh, e... ehm...",那、那個……！,,"저, 저기…!","Ach, und ... äh ..."
-462,1747,,"Potresti per favore evitare che mi caccino da questa chat?",你不把我趕出這個聊天網站嗎？,,"나를 이 채팅 사이트에서
+462,1747,,Potresti per favore evitare che mi caccino da questa chat?,你不把我趕出這個聊天網站嗎？,,"나를 이 채팅 사이트에서
 쫓아내지 않아도 괜찮아?","Könntest du bitte dafür sorgen, dass ich nicht
 von dieser Seite gesperrt werde?"
 463,2001,,"D'ora in poi, sii un buon amico di Naoya.
@@ -491,7 +491,7 @@ A quanto pare le racconta molte cose...","這樣啊……
 那孩子和雅典娜小姐說了不少事情呢。",,"……그렇군요
 그 아이, 아테나 씨에겐 여러 이야기를 했군요","... Verstehe.
 Anscheinend erzählt er ihr viel ..."
-552,4046,,"I... non mi ero reso conto che fosse così preoccupato per la famiglia.","而且我都不知道……
+552,4046,,I... non mi ero reso conto che fosse così preoccupato per la famiglia.,"而且我都不知道……
 原來他對我們家人間的事那麼煩惱。",,"게다가 우리 가족에 대해서도
 그 아이가 그렇게나 고민하고 있었을 줄은… 몰랐어요","Ich ... Ich hatte keine Ahnung, dass er sich
 wegen unserer Familie Sorgen macht."

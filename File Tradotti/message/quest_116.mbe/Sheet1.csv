@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 100,3004,,"Heh, quel pugno brucia, te lo concedo.",你的拳頭還挺有力的嘛。,,"댁의 펀치, 꽤 먹혔어","He, das hat wehgetan, das muss ich dir
 lassen."
 101,3004,,"Quello che hai fatto è stato davvero infantile,
@@ -71,7 +71,7 @@ significa che sono a corto di nuovi Digimon e non è buono, per niente.","因為
 지금의 전력으론 역시 조금 부족하거든","Wegen all meiner Probleme in letzter Zeit, habe
 ich keine neuen Digimon. Das ist nicht gut.
 Ganz und gar nicht."
-204,3004,,"Inoltre...ho anche una vendetta da consumare prima piuttosto che poi.","還有！
+204,3004,,Inoltre...ho anche una vendetta da consumare prima piuttosto che poi.,"還有！
 我也想順便“復仇＂。",,"………플러스!
 가는 김에 ""리벤지""도 하고 싶어","Außerdem ... will ich mich für etwas rächen, und
 zwar so bald wie möglich."
@@ -187,7 +187,7 @@ wiederzusehen!"
 402,3004,,"Ehi, ti ricordi chi sono?",你還記得我嗎？,,나를 기억하고 있어?,"Weißt du noch, wer ich bin?"
 403,4942,,Io no. Chi sei tu...?,你是誰啊……,,"누구냐, 너는",Nein. Wer bist du ...?
 404,3004,,Non dirmi che te ne sei dimenticato.,可別說你忘了我喔？,,기억나지 않는다고는 하지 않겠지?,"Tu nicht so, als ob du es vergessen hättest."
-405,4942,,"Ma... Sì, l'ho fatto..
+405,4942,,"Ma... Sì, l'ho fatto...
 Almeno non sei nei miei banchi di memoria.","……我忘了。
 應該說，我沒有記錄你的資料。",,"…기억나지 않는군
 그렇다기보다 네 데이터는 기억되어 있지 않다","Doch, das habe ich wohl ... Zumindest bist du
@@ -229,7 +229,7 @@ Ich werde dich vermöbeln und hineinmarschieren!"
 413,3004,,"Non perderò stavolta! Non con il mio amico
 [p] al mio fianco qui!",這次我會打倒你！　——和伙伴一起！,,이번엔 쓰러뜨리겠어! ――동료와 함께 말이야!,"Dieses Mal werde ich nicht verlieren! Nicht mit
 [p] an meiner Seite!"
-501,3004,,"Sai cosa? Mi sento... in pace ora.",……我放心了。,,…안심했어,"Weißt du was? Ich fühle mich mit mir und der Welt
+501,3004,,Sai cosa? Mi sento... in pace ora.,……我放心了。,,…안심했어,"Weißt du was? Ich fühle mich mit mir und der Welt
 im Reinen."
 502,2001,,?,？？,,??,?
 503,3004,,"Probabilmente sono stato un peso per voi ragazzi con i Digimon che

@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 101,3001,,"Devo parlare di Nokia... dei Rebels.
 Puoi venire in EDEN?","我想找你談談關於反叛者的……諾奇雅的事。
 你可以來一下EDEN嗎？",,"리벨리온즈의… 노키아에 대해 상담하고 싶은 게 있다
@@ -46,7 +46,7 @@ Io...voglio che tu metta fine alle attività di Nokia con i Rebels.","我就單�
 Ich ... möchte, dass du Nokias Aktivitäten mit
 den Rebels beendest."
 161,2001,,?,？？,,??,?
-162,3001,,"Capisci? La sua esistenza non è altro che una seccatura per me.","你也知道吧？
+162,3001,,Capisci? La sua esistenza non è altro che una seccatura per me.,"你也知道吧？
 她的存在對我來說只是一個阻礙。",,"…알잖아?
 그녀의 존재는 내게 있어선 방해일 뿐이다","Hast du mich verstanden?
 Ihre Existenz wurmt mich."
@@ -84,7 +84,7 @@ Manchmal gefällt es mir, manchmal nicht."
 我們去EDEN公共區域好了。",,"…그렇군
 EDEN 커뮤니티 에어리어에라도 가볼까…","Also, gehen wir zum Gemeinschaftsbereich
 von EDEN ..."
-201,3001,,"Lì... Che ne dici se parliamo su quella panchina?",嗯……去那張長椅上說話吧。,,그렇군… 저 벤치에서 이야기할까,"So ... Wie wäre es, wenn wir uns auf der Bank
+201,3001,,Lì... Che ne dici se parliamo su quella panchina?,嗯……去那張長椅上說話吧。,,그렇군… 저 벤치에서 이야기할까,"So ... Wie wäre es, wenn wir uns auf der Bank
 unterhalten?"
 210,4910,,"Eh? Se mi piace EDEN? Che mi piaccia o no,
 è diventato parte integrante della vita ormai e mi ha semplificato
@@ -144,7 +144,7 @@ quindi possono dire come si sentono veramente. Ecco perché amo EDEN.","但我�
 zurückgehalten, wie im echten Leben. Hier können
 sie ehrlich sein. Dafür liebe ich EDEN."
 251,3001,,Mmm...,呼……,,…후우,Hm ...
-252,3001,,"Proprio come pensavo. È davvero un buon posto.",這裡果然是個好地方呢。,,"역시 좋은 곳이군, 여기는","Wie ich es mir gedacht hatte. Es ist tatsächlich
+252,3001,,Proprio come pensavo. È davvero un buon posto.,這裡果然是個好地方呢。,,"역시 좋은 곳이군, 여기는","Wie ich es mir gedacht hatte. Es ist tatsächlich
 ein guter Ort."
 253,2001,,...,……,,……,...
 254,3001,,Sai perché è stato creato EDEN?,"你知道這個EDEN
@@ -272,7 +272,7 @@ invitare qualcuno a unirsi a noi, quindi non sono riuscito a parlarle.","我想�
 아무래도 권유하는 것에 정신이 팔렸는지 연결이 안 돼서…","Ich habe versucht, Nokia zu kontaktieren, aber sie
 war gerade dabei, jemanden zu rekrutieren, also
 konnte ich nicht mit ihr sprechen."
-287,4914,,"Ha detto che dovrei contattarti se fossi mai nei guai.","不過她有說
+287,4914,,Ha detto che dovrei contattarti se fossi mai nei guai.,"不過她有說
 遇到什麼麻煩的話就連絡[p]！",,"곤란한 일이 있다면
 [p] 씨에게 연락하라는 얘길 들었으니까 말임다!","Sie meinte, dass ich dich kontaktieren solle,
 falls ich jemals in der Patsche sitzen sollte."
@@ -295,7 +295,7 @@ Waaaaaah!!!","嗚哇！？　等等、你們、不要……
 嗚哇啊啊啊啊啊————！！",,"우왓!? 잠, 너, 그만…
 우와악아아―――――― 아아, 아아아아―――――!!","Waaas?! Mom– ... Nein ... Stopp.
 Aaahhh!"
-291,3001,,"Sembra un'emergenza... non hai intenzione di andare ad aiutarlo?","情況看來似乎很危急……
+291,3001,,Sembra un'emergenza... non hai intenzione di andare ad aiutarlo?,"情況看來似乎很危急……
 你要去救他吧？",,"아무래도 긴급사태인 것 같군…
 …구하러 갈 거지?","Es scheint ein Notfall zu sein ... Wirst du ihm
 nicht helfen?"
@@ -338,7 +338,7 @@ aber ... dann hat sich die Lage zugespitzt."
 411,3001,,...,……,,……,...
 412,3001,,"Un hacker fallito, eh?",落伍的駭客啊……,,시대에 뒤쳐진 해커인가…,"Ein Ex-Hacker, was?"
 413,2001,,?,？？,,??,?
-414,3001,,"Suppongo che dovremo anche noi cambiare con i tempi...","或許我們
+414,3001,,Suppongo che dovremo anche noi cambiare con i tempi...,"或許我們
 也該有所改變了呢……",,"우리도
 변해야만 하는 걸지도 모르겠군","Wir müssen wohl auch mit der Zeit mitgehen,
 schätze ich ..."
@@ -372,7 +372,7 @@ nennen ... Das ist doch alles bloß leeres
 Geschwätz!"
 421,3001,,"[p], facciamolo.",[p]，我們上。,,"[p], 하자","[p], auf geht’s."
 422,4915,,Che la sfida abbia inizio!!!,來就來啊……看我把你們打得落花流水！！,,해 주겠어… 당할까 보냐!!,"Zeigt, was ihr könnt!"
-501,4915,,"C...così...questa...questa è la potenza di Yuugo degli Zaxons...
+501,4915,,"C...così...questa...questa è la potenza di Yuugo degli Zaxon...
 È a un livello completamente diverso dal mio!","這這這這這就是……Z、Zaxon的YUGO……
 等、等級……也差太多了吧……！",,"이이이이이게… 재, 잭슨의 유고…
 겨, 격이… 너무 다르잖아…!","S-So mächtig ist Yuugo von den Zaxons also.
@@ -386,7 +386,7 @@ zu bessern."
 …원하는 자에게는 동등하게 문이 열릴 것이니","Wenn du willst, kannst du dem Zaxon-Forum einen
 Besuch abstatten ... Unsere Tür steht allen offen."
 504,4915,,...,……,,………,...
-505,4914,,"Proprio quello che mi aspetterei da Yuugo degli Zaxons.
+505,4914,,"Proprio quello che mi aspetterei da Yuugo degli Zaxon.
 Forza demoniaca e un'abilità di portare nuovi membri facilmente...","不、不愧是Zaxon的YUGO先生。
 不只實力堅強，擴增成員好像也很輕而易舉……",,"여, 역시 잭슨의 유고 씨임다
 귀신 같이 강한 데다 순식간에 멤버도 늘린 것 같고…","Von Yuugo von den Zaxons hatte ich nichts anderes
@@ -449,7 +449,7 @@ Nokia, meine ich."
 524,2001,,?,？？,,??,?
 525,3001,,Ci stanno portando a fare una caccia all'oca.,總會被某個東西耍得團團轉的這一點。,,"무언가에 휘둘려지며 살아가는 것이, 말이야",Wir bemühen uns beide vergeblich um etwas.
 526,3001,,"...Ma ti prego, preparati.",不過請你做好心理準備。,,…하지만 각오해두길 바란다,... Aber halte dich bitte bereit.
-527,3001,,"La prossima volta che ci incontreremo saremo nemici.",下次見面時，我們就是敵人了。,,"다음에 만날 때는, 적이야","Wenn wir uns das nächste Mal sehen, werden wir
+527,3001,,La prossima volta che ci incontreremo saremo nemici.,下次見面時，我們就是敵人了。,,"다음에 만날 때는, 적이야","Wenn wir uns das nächste Mal sehen, werden wir
 Feinde sein."
 601,3006,,...Ti ha chiesto di proteggerla?,叫你保護她是嗎……,,"…그녀를 지켜주길 바란다, 라","... Er hat dich gebeten, sie zu schützen?"
 602,3006,,"All'inizio il caso serviva solo a ostacolare le sue attività, no?
@@ -470,7 +470,7 @@ typisches Teenie-Verhalten ..."
 606,3006,,"...La maggior parte delle persone non si lascia smuovere dalle
 semplici parole.",很多事情不是用“說的”就好。,,"…대체적인 건 ""말""로는 움직이지 않아","Die meisten Leute werden von Worten allein
 nicht motiviert."
-607,3006,,"I possibili eventi del futuro dovrebbero spingerti in avanti.","今後可能會發生的某起“事件”
+607,3006,,I possibili eventi del futuro dovrebbero spingerti in avanti.,"今後可能會發生的某起“事件”
 應該會促使你們向前進。",,"이후 일어날 어느 정도의 ""사건""이
 너희들을 앞으로 나아가게 해 줄 거다","Die möglichen Zukunftsaussichten sollten dich
 antreiben."
