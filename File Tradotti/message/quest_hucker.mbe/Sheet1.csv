@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 0,4200,,"Uuuuh!? Mi stai dicendo di smetterla di fare l'hacker!?
 Assolutamente no! Il brivido che provo a fare il
 cattivo è troppo bello per rinunciarci! Ora togliti di mezzo!","什麼！？　要我別再當駭客？
@@ -50,7 +50,7 @@ prometto di trattare meglio i miei Digimon d'ora in poi?","我、我知道了我
 디지몬을 더 이상 혹사시키지 않을게…!","Okay, okay! Ich verstehe schon, was du willst!
 Jetzt halt die Klappe ... Lässt du mich in Ruhe,
 wenn ich verspreche, Digimon besser zu behandeln?"
-7,4200,,"Odio avere a che fare con gente di merda come te...",我已經受夠被你這種傢伙糾纏不休了……,,너 같은 거랑 얽히는 건 질색이야…,"Ich hasse es, mich mit Speichelleckern wie dir
+7,4200,,Odio avere a che fare con gente di merda come te...,我已經受夠被你這種傢伙糾纏不休了……,,너 같은 거랑 얽히는 건 질색이야…,"Ich hasse es, mich mit Speichelleckern wie dir
 abgeben zu müssen ..."
 10,4201,,"Non ho mai veramente voluto fare
 l'Hacker, lo giuro! Ma io, ma io... Aaaaaaugh!","我、我其實也不想當什麼駭客啊！
@@ -577,10 +577,10 @@ am liebsten hast, Loser!"
 Ho avuto un ripensamento. Non causerò più problemi.",對不起啦……我今後會洗心革面的。,,미안해… 앞으로는 마음을 고쳐먹을게,"Tut mir leid ... Ich habe es mir anders überlegt
 und gebe jetzt auf. Ich werde keine Probleme
 mehr machen."
-400,2000,,"Questo deve essere l'hacker menzionato da Mirei!",好像是米蕾提到的駭客……！,,미레이가 말했던 해커인 것 같다…!,"Das muss der Hacker sein, von dem Mirei erzählt
+400,2000,,Questo deve essere l'hacker menzionato da Mirei!,好像是米蕾提到的駭客……！,,미레이가 말했던 해커인 것 같다…!,"Das muss der Hacker sein, von dem Mirei erzählt
 hatte!"
 401,2000,,È l'hacker nella lista nera!,好像是黑名單裡的駭客……！,,블랙리스트의 해커인 것 같다…!,Das ist der Hacker von der schwarzen Liste!
-410,2000,,"Deve essere il fratello maggiore di cui Takeshi parlava!",好像是健司口中的“哥哥”……！,,"타케시가 말했던 ""형""인 것 같다…!","Das muss der große Bruder sein, den Takeshi
+410,2000,,Deve essere il fratello maggiore di cui Takeshi parlava!,好像是健司口中的“哥哥”……！,,"타케시가 말했던 ""형""인 것 같다…!","Das muss der große Bruder sein, den Takeshi
 erwähnt hatte!"
 420,2000,,"Questo deve essere il fratello maggiore che Mamoru ha menzionato
 prima!",好像是真守說的“大姊哥”……！,,"마모루가 말했던 ""누나형""인 것 같다…!","Das muss der Ältere sein, den Mamoru
@@ -655,7 +655,7 @@ Sono sinceramente dispiaciuto dal profondo del mio cuore.","我不會再利用�
 真的很抱歉。",,"이제 디지몬을 이용해 사기는 치지 않겠습니다
 죄송했습니다","Ich werde meine Digimon nicht mehr einsetzen, um
 andere zu betrügen. Es tut mir aufrichtig leid."
-600,4199,,"Devi essere tu quello che ha maltrattato i miei fratelli!",我說你，竟敢疼愛了我的弟弟們一番啊……？,,"너, 잘도 내 동생들을 귀여워해 줬구나…?","Du bist wohl die Person, die meine Brüder
+600,4199,,Devi essere tu quello che ha maltrattato i miei fratelli!,我說你，竟敢疼愛了我的弟弟們一番啊……？,,"너, 잘도 내 동생들을 귀여워해 줬구나…?","Du bist wohl die Person, die meine Brüder
 vermöbelt hat!"
 601,4199,,"Come probabilmente avrai già capito, sono Suguru,
 il più anziano dei Tre Truffatori!",沒錯，我就是三兄弟的長男阿傑。,,"그래, 내가 3형제의 장남, 스구루야!","Wie du wohl schon gemerkt hast, bin ich Suguru,
@@ -724,8 +724,9 @@ niente di giusto, per niente.","這真是何等淒慘啊……
 남자도 여자도 되지 못하고… 동생들의 원수도 갚지 못하고…","Was für ein erbärmliches Ende ... Ich bin wirklich
 ein Niemand, innen drin und nach außen hin.
 Ich kann nichts richtig machen."
-622,4199,,"...Huh? Ero il più forte dei Truffatori?
-E sono un buon fratello/sorella per Takeshi e Mamoru, non importa cosa?","…………咦？　我是三兄弟裡最強的？
+622,4199,,"...Eh? Ero il più forte dei Truffatori?
+E sono un buon fratello o una buona sorella per Takeshi e Mamoru,
+a qualunque costo?","…………咦？　我是三兄弟裡最強的？
 已經是了不起的“大姊哥”了……？",,"………………어? 3형제 중에서 가장 강했다고?
 훌륭한 ""누나형""이었다고…?","... Was? Ich war der stärkste der Scammer?
 Und von allem anderen abgesehen, bin ich gut
@@ -753,7 +754,7 @@ Meglio che torni a fare rapporto a Mirei.","大家似乎都反省過了……
 回去向米蕾報告吧。",,"모두 반성해준 것 같다…
 돌아가서 미레이에게 보고하자","Sie zeigen jetzt alle Reue ... Ich sollte es Mirei
 berichten."
-630,4199,,"Mi dispiace tanto se vi abbiamo causato così tanti problemi...",真抱歉，給你添麻煩了。,,…폐를 끼쳐서 미안했어,"Es tut mir so leid, dass wir dir so viele Probleme
+630,4199,,Mi dispiace tanto se vi abbiamo causato così tanti problemi...,真抱歉，給你添麻煩了。,,…폐를 끼쳐서 미안했어,"Es tut mir so leid, dass wir dir so viele Probleme
 gemacht haben ..."
 631,4199,,"...A proposito, posso avere il tuo ID DigiLine,
 per caso?",對了，告訴我你的數碼連線的ID嘛。,,………그리고 디지라인의 ID 알려줘,"... Apropos, könnte ich deine Digiline-Daten
@@ -777,11 +778,11 @@ decisamente macabro, però.","這是來自御神樂米蕾的委託……
 看到“處罰”這種字眼，真令人不安……",,"미카구라 미레이에게서 온 의뢰다…
 ""벌""이라는 단어에서 불온함이 느껴진다…","Ein Fall von Mirei ... Ihn als „Strafe“ zu
 bezeichnen, ist aber etwas morbide."
-721,2000,,"Meglio andare al DigiLab e chiederle direttamente di cosa ha bisogno.",去「數碼實驗室」詢問詳情吧。,,「디지랩」으로 가서 자세한 이야기를 듣고 오자,"Geh lieber zum DigiLab und frag sie direkt,
+721,2000,,Meglio andare al DigiLab e chiederle direttamente di cosa ha bisogno.,去「數碼實驗室」詢問詳情吧。,,「디지랩」으로 가서 자세한 이야기를 듣고 오자,"Geh lieber zum DigiLab und frag sie direkt,
 was sie braucht."
-730,2000,,"Un caso da Mirei... Mi chiedo perché abbia tanta fretta...","這是來自御神樂米蕾的委託……
+730,2000,,Un caso da Mirei... Mi chiedo perché abbia tanta fretta...,"這是來自御神樂米蕾的委託……
 「盡快」是怎麼回事呢……？",,"미카구라 미레이에게서 온 의뢰다…
 급한 용무라니 무슨 일인 걸까…?","Ein Fall von Mirei ... Ich frage mich, warum sie
 es so eilig hat ..."
-731,2000,,"Meglio andare al DigiLab e chiederle direttamente di cosa ha bisogno.",趕快去「數碼實驗室」詢問詳情吧。,,빨리「디지랩」으로 가서 자세한 이야기를 듣고 오자,"Geh lieber zum DigiLab und frag sie direkt,
+731,2000,,Meglio andare al DigiLab e chiederle direttamente di cosa ha bisogno.,趕快去「數碼實驗室」詢問詳情吧。,,빨리「디지랩」으로 가서 자세한 이야기를 듣고 오자,"Geh lieber zum DigiLab und frag sie direkt,
 was sie braucht."

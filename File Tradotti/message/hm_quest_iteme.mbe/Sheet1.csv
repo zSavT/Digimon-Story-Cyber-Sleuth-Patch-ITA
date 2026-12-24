@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 1250,1003,,"Oh, ciao hacker...
 Sono un po' nei guai.","駭客先生……
 我好煩惱，該怎麼辦好呢……",,"해커 씨…
@@ -9,7 +9,7 @@ me e non so cosa fare.","其實，我掉了「重要物品」，
 實在是束手無策了……",,"실은「소중한 것」을 잃어버려서
 망연자실해 있던 참이랍니다…","Ich habe etwas verloren, was mir sehr wichtig ist,
 und nun weiß ich nicht weiter."
-1252,1003,,"Credo che sia su Under Kowloon Lv. 1.",我想應該在Under Kowloon Lv.1。,,장소는 언더 쿠롱 Lv.1이었던 것 같아요,"Ich glaube, es befindet sich auf Ebene 1 in
+1252,1003,,Credo che sia su Under Kowloon Lv. 1.,我想應該在Under Kowloon Lv.1。,,장소는 언더 쿠롱 Lv.1이었던 것 같아요,"Ich glaube, es befindet sich auf Ebene 1 in
 Unter Kowloon."
 1253,1003,,"C'è una ricompensa per te,
 ovviamente, se me lo riporterai. Per favore,
@@ -92,7 +92,7 @@ weiter. Komm schon, hol es mir bitte!"
 1284,1016,,"Wow! L'hai trovato? Ah, ti devo un favore enorme!","喔喔！　你找到了嗎！？
 太謝謝你啦！　真是幫了大忙！",,"오오! 찾아와 준 거냐!?
 고마워! 신세 졌다!","Ui! Du hast es gefunden? Ah, ich schulde dir was!"
-1285,1016,,"Aspetta la ricompensa! Te la manderò presto!","之後我會送回禮給你的。
+1285,1016,,Aspetta la ricompensa! Te la manderò presto!,"之後我會送回禮給你的。
 你要好好確認喔！",,"보수는 나중에 보낼게.
 꼭 확인해줘!","Freu dich auf die Belohnung! Ich schicke sie dir
 bald!"
@@ -136,7 +136,7 @@ Davvero, lo farò!","你能幫我找到嗎？
 我會準備謝禮的！　拜託你了，駭客先生！",,"나 대신 찾아와주지 않겠어?
 제대로 답례는 할 테니까! 부탁이야, 해커 씨!!","Holst du es mir zurück? Ich werde dich auch dafür
 belohnen! Ehrenwort!"
-1304,1020,,"Grazie mille! Non posso credere che tu l'abbia trovato!","謝謝你！
+1304,1020,,Grazie mille! Non posso credere che tu l'abbia trovato!,"謝謝你！
 你找到了耶！",,"고마워!
 찾아와줬구나!!","VIELEN, vielen Dank! Ich kann’s nicht glauben,
 dass du es gefunden hast!"
@@ -199,7 +199,7 @@ A quanto pare la tua reputazione era ben fondata.","喔喔！　你找到「重�
 不愧是傳聞的駭客！",,"오오!「소중한 것」을 찾아와주었군!
 역시 소문이 날 만한 해커다!","Aha! Du hast es zurückgebracht! Anscheinend hast
 du deinen Ruf zurecht."
-1325,1026,,"Te ne sono grato. La tua ricompensa sta arrivando.","之後我會送回禮過去。
+1325,1026,,Te ne sono grato. La tua ricompensa sta arrivando.,"之後我會送回禮過去。
 ……謝謝你，我發自內心感謝。",,"보수는 후에 보내두겠네.
 …고마워, 진심으로 감사한다","Ich weiß es zu schätzen. Deine Belohnung ist
 unterwegs."
@@ -287,7 +287,7 @@ reputazione era ben fondata.","喔喔！　你找到「重要物品」啦！
 不愧是傳聞的駭客！",,"오오!「소중한 것」을 찾아와주었군!
 역시 소문의 해커다!","Aha! Du hast es zurückgebracht! Anscheinend hast
 du deinen Ruf zurecht."
-1355,1082,,"Te ne sono grato. La tua ricompensa sta arrivando.","之後我會送回禮過去。
+1355,1082,,Te ne sono grato. La tua ricompensa sta arrivando.,"之後我會送回禮過去。
 ……謝謝你，我發自內心感謝。",,"보수는 후에 보내두겠네.
 …고마워, 진심으로 감사한다","Ich weiß es zu schätzen. Deine Belohnung ist
 unterwegs."
@@ -299,7 +299,7 @@ unterwegs."
 弄丟在哪了……我好困擾喔。",,"실은 나,「소중한 것」을 어딘가에 떨어트려서…
 굉장히 곤란해","Aaalso, ich habe was ziemlich Wichtiges verloren.
 Das ist ziemlich übel."
-1362,1102,,"Sono sicuro al 99% di averlo lasciato nella Covo dei Demons.",我想一定是掉在惡魔巢穴。,,떨어트린 곳은 분명 데몬즈 아지트일 거야,"Ich bin zu 99 % sicher, dass ich es in der Demons-
+1362,1102,,Sono sicuro al 99% di averlo lasciato nel Covo dei Demons.,我想一定是掉在惡魔巢穴。,,떨어트린 곳은 분명 데몬즈 아지트일 거야,"Ich bin zu 99 % sicher, dass ich es in der Demons-
 Höhle fallen lassen habe."
 1363,1102,,"Lo cercheresti per me? Ti ricompenserò!
 Davvero, lo farò!","你能幫我找到嗎？
@@ -465,7 +465,7 @@ Imperturbabile, sempre e comunque.","哼！　本大爺可是隨時都很酷的�
 隨時都不會動搖喔！",,"헷! 이몸은 늘 쿨한 디지몬이라고!
 언제 어떤 때에도 동요하지 않는다고!","Zieh dir das rein, ich bin das coolste Digimon.
 Cooler als cool. Mich bringt nichts aus der Ruhe."
-1421,1697,,"...Ma ho perso qualcosa di importante e sono un po'... nel panico.","……但其實，我弄丟了「重要物品」，
+1421,1697,,...Ma ho perso qualcosa di importante e sono un po'... nel panico.,"……但其實，我弄丟了「重要物品」，
 現在好混亂喔……",,"…하지만 실은「소중한 것」을 잃어버려서
 제법 패닉 상태라고…","... Allerdings habe ich etwas Wichtiges verloren
 und, äh, schiebe Panik deswegen."
@@ -506,7 +506,7 @@ un oggetto molto importante che ho perso!","其實我希望你，幫我去找出
 나 대신 찾아왔으면 해","Ich möchte bitte, dass du ein sehr wichtiges
 Item für mich findest, das ich verloren
 habe!"
-1432,1698,,"Penso che sia nella Covo dei Demons,
+1432,1698,,"Penso che sia nel Covo dei Demons,
 e ho quasi sempre ragione, quindi contaci!","我想一定是掉在惡魔巢穴。
 我說的一定沒錯啦。",,"잃어버린 곳은 데몬즈 아지트다.
 내 말이니까 틀림없어","Ich glaube, es befindet sich in der Demons-Höhle,
@@ -548,7 +548,7 @@ A quanto pare la tua reputazione era ben fondata.","喔喔！　你找到「重�
 不愧是傳聞的駭客！",,"오오!「소중한 것」을 찾아와주었군!
 역시 소문의 해커다!","Aha! Du hast es zurückgebracht! Anscheinend hast
 du deinen Ruf zurecht."
-1445,1699,,"Te ne sono grato. La tua ricompensa sta arrivando.","之後我會送回禮過去。
+1445,1699,,Te ne sono grato. La tua ricompensa sta arrivando.,"之後我會送回禮過去。
 ……謝謝你，我發自內心感謝。",,"보수는 후에 보내두겠네.
 …고마워, 진심으로 감사한다","Ich weiß es zu schätzen. Deine Belohnung ist
 unterwegs."

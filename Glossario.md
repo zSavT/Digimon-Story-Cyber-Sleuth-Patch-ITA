@@ -137,3 +137,5 @@ Questo glossario definisce la terminologia ufficiale e le linee guida di adattam
 4. **Dialoghi e Punteggiatura**:
    - Usare le virgolette doppie alte (`"..."`) per i dialoghi all'interno dei testi o citazioni.
    - Preservare i caratteri speciali come `...` (tre punti) senza spazi prima e dopo se uniti al testo per pause del parlato.
+5. **Simbolo dei numeri ordinali (`°`)**:
+   - Non inserire uno spazio dopo il simbolo `°` (es. scrivere `12°piano`, `1°turno`, `3°grado`, `4°piano`), poiché lo spazio successivo viene gestito automaticamente dal motore di gioco.

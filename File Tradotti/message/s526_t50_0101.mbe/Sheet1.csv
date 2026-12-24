@@ -1,6 +1,6 @@
 ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 1,3047,,Un caso dal Detective Matayoshi?,你說是又吉先生發的委託？,,마타요시 씨의 의뢰라고?,Ein Fall von Kommissar Matayoshi?
-2,3046,,"Sì. E sembra che qualcuno abbia finalmente perso la testa.",沒錯，看來終於發瘋了啊。,,"그래. 아무래도 결국
+2,3046,,Sì. E sembra che qualcuno abbia finalmente perso la testa.,沒錯，看來終於發瘋了啊。,,"그래. 아무래도 결국
 이상해지고 만 모양이야","Ja. Und sieht ganz so aus, als wäre jemand endlich
 durchgedreht."
 3,2020,,"Chi?
@@ -44,7 +44,7 @@ Ehehehe.","雖然搞不太清楚，但好像幫上忙了，我好高興喔。
 嘿嘿嘿。",,"영문은 모르겠지만 도움이 되었다니 기쁘네요.
 에헤헤","Ich habe keine Ahnung, was los ist, freue mich
 aber, behilflich zu sein. Hehehe."
-19,3007,,"Sei incredibile! Che vergogna per un hacker essere hackerato!","大笨蛋！
+19,3007,,Sei incredibile! Che vergogna per un hacker essere hackerato!,"大笨蛋！
 駭客還被人入侵，也太丟臉了吧！",,"멍청아!
 해커가 해킹을 당해선 꼴이 말이 아니잖아!","Ist es denn zu fassen! Es sollte dir peinlich
 sein, als Hacker gehackt zu werden!"
@@ -116,7 +116,7 @@ stessero facendo questa danza ridicola.","根據那機器，證明了他們在�
 분명히 숙면 중이었다는 것이 증명되었다","Diese Daten beweisen, dass sie zu der Zeit, in der
 sie angeblich diesen albernen Tanz aufgeführt
 haben, fest geschlafen haben."
-36,3046,,"Informazioni sul tracker di attività? Anche i Digivice ne sono dotati.","原來是這樣，活動記錄器的資訊啊。
+36,3046,,Informazioni sul tracker di attività? Anche i Digivice ne sono dotati.,"原來是這樣，活動記錄器的資訊啊。
 這麼說來，Digivice也有這功能。",,"과연, 액티브 트래커 정보인가.
 그러고보니 디지바이스에 달려있었지",Trackerdaten? Digivices haben so etwas auch.
 37,3007,,"In breve, questo è un grave incidente di hacking.
@@ -145,7 +145,7 @@ una strana festa da ballo?","……請等一下。
 한다는게 괴상한 댄스 파티?","Moment. Derjenige hat also eine Menge Konten
 gehackt, hatte es aber nur auf diese komische
 Tanzveranstaltung abgesehen?"
-42,3046,,"Non sembra che le vittime abbiano molto di cui preoccuparsi.",這樣也沒對被害者造成任何麻煩吧？,,피해자들은 전혀 곤란할 게 없잖아,"Dann brauchen sich die Opfer ja wohl keine
+42,3046,,Non sembra che le vittime abbiano molto di cui preoccuparsi.,這樣也沒對被害者造成任何麻煩吧？,,피해자들은 전혀 곤란할 게 없잖아,"Dann brauchen sich die Opfer ja wohl keine
 weiteren Sorgen machen."
 43,3047,,"Certo che sì! Sono dannatamente preoccupato!
 Mi hanno fatto fare la figura dello stupido!","不對，很麻煩啊！　我超困擾的！
@@ -667,7 +667,7 @@ che la sicurezza di EDEN è stata compromessa.","安全系統被破解的這件�
 카미시로에게는 치명적일 테니까","Kamishiro könnte erledigt sein, wenn Leute
 herausfinden, dass die Sicherheit von EDEN
 gefährdet war."
-184,3047,,"Bene per Matayoshi. Ma la mia ferita all'orgoglio di hacker?","那樣只有又吉先生得到好處啊。
+184,3047,,Bene per Matayoshi. Ma la mia ferita all'orgoglio di hacker?,"那樣只有又吉先生得到好處啊。
 我們被犯人踐踏的駭客自尊又該怎麼辦啊？",,"그러면 마타요시 씨만 재미있게 되는 거잖아.
 그놈들에게 짓밟힌 내 해커로서의
 자존심은 어떻게 되는 건데?","Ist ja für Matayoshi alles schön und gut. Aber was
@@ -677,8 +677,8 @@ ist mit meinem verletzten Stolz als Hacker?"
 그걸로 참아",Da musst du dieses Mal wohl durch.
 186,3047,,Hmph...,唉……,,뿌우……,Hmpf ...
 187,3047,,"Suppongo che questo significhi che la fiaba di Kumi Minamiasagaya
-debba giungere al termine. Non c'è modo che il suo concerto
-possa andare avanti ora.","童話故事不會一直持續下去呢，
+debba giungere al termine. È impossibile che il suo concerto
+possa tenersi ora.","童話故事不會一直持續下去呢，
 南阿佐谷久美的演唱會也會毀了吧。",,"동화는 언제까지고 계속되지 않는 법이구나.
 미나미아사가야 쿠미의 라이브도 이제 끝이려나","Das heißt wohl, dass Kumis Märchen enden muss.
 Unter den Umständen kann ihr Konzert doch auf
@@ -697,7 +697,7 @@ Faranno finta di niente dopo quello che è successo?","EDEN的營運團隊在想
 只要沒用在犯罪上就隨便了嗎？",,"EDEN의 운영 측은 뭘 생각하는 거지!?
 범죄에 사용되지만 않으면 무시해도 상관없다는 건가?","Was denken die sich bei Kamishiro denn?! Lassen
 die das alles einfach so durchgehen?"
-191,3046,,"Forse Kamishiro ha fatto un accordo segreto con il colpevole.",……說不定是犯人跟神代企業間有什麼私下交易吧。,,"…범인과 카미시로 사이에 뒷거래가 있었던 건지도
+191,3046,,Forse Kamishiro ha fatto un accordo segreto con il colpevole.,……說不定是犯人跟神代企業間有什麼私下交易吧。,,"…범인과 카미시로 사이에 뒷거래가 있었던 건지도
 모르겠군","Vielleicht hat Kamishiro insgeheim eine Abmachung
 mit dem Täter getroffen."
 192,3046,,Per consentirgli di andare avanti finché non vengano commessi atti criminali.,可能只要不用在犯罪上，今晚就放過他。,,범죄행위에 이르지만 않는다면 오늘 밤 일어날 일은 눈감아 준다고,"Dass das Ganze stattfinden darf, solange nichts

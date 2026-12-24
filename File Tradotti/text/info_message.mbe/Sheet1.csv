@@ -1,4 +1,4 @@
-﻿ID,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Japanese,English,Chinese,EnglishCensored,Korean,German
 1,,"Hai ricevuto un
 ""lasciapassare gratuito"".",獲得【通行車票】,,"【프리패스】
 를 입수했습니다.","Du hast eine „Freikarte“
@@ -38,7 +38,7 @@ Digimon scansionato al tuo gruppo.","回到數碼農場
 파티에 넣어봅시다!","Besuche eine Digifarm und füge das gescannte
 Digimon zu deiner Gruppe hinzu."
 12,,è stato aggiunto alla fattoria!,已經加入農場島了！,,이 팜에 추가되었습니다!, wurde zur Farm hinzugefügt!
-13,,Hai ricevuto un “Digivice”.,獲得【Digivice】,,"【디지바이스】
+13,,"Hai ricevuto un ""Digivice"".",獲得【Digivice】,,"【디지바이스】
 를 입수했습니다.",Du hast ein „Digivice“ erhalten.
 14,,Tornello è chiuso.,剪票口閘門關閉中,,개찰구는 닫혀 있다.,Die Ticketschranke ist geschlossen.
 15,,"Hai utilizzato il tuo biglietto gratuito per
@@ -64,7 +64,7 @@ zur Plattform zurückkehren."
 19,,Scansione completata.,掃描完畢,,스캔을 완료했다.,Scan abgeschlossen.
 22,,"Hai ricevuto la parola chiave ""[2Kowloon]""!",獲得關鍵字【[2Kowloon]】！,,"키워드【[2쿠롱]】
 을 획득!",Du hast das Stichwort „[2Kowloon]“ erhalten!
-23,,Hai ricevuto “???”,獲得【？？？】,,"【？？？】
+23,,"Hai ricevuto ""???""",獲得【？？？】,,"【？？？】
 을 입수했습니다.",Du hast „???“ erhalten.
 24,,Seguiamo Nokia!,追上諾奇雅,,노키아를 쫓아가자.,Folgen wir Nokia!
 25,,"Non puoi percorrere questa strada.
