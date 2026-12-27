@@ -55,22 +55,31 @@ def verify_csv_alignment():
                 
                 # Read translated (ID and Speaker columns for all rows)
                 tran_data = []
+                tran_col_error = False
                 try:
-                    with open(tran_filepath, 'r', encoding='utf-8', newline='') as f:
+                    with open(tran_filepath, 'r', encoding='utf-8-sig', newline='') as f:
                         reader = csv.reader(f)
                         try:
-                            header = next(reader) # skip header
+                            tran_header = next(reader) # skip header
                         except StopIteration:
-                            pass
+                            tran_header = []
                         
+                        expected_cols = len(tran_header)
                         for line_num, row in enumerate(reader, start=2):
                             if row:
+                                if expected_cols > 0 and len(row) != expected_cols:
+                                    print(f"COLUMN MISMATCH in file '{rel_path}' at row {line_num} (ID={row[0]}): expected {expected_cols} columns, got {len(row)} (check for unquoted commas).")
+                                    tran_col_error = True
                                 if len(row) < 2:
                                     tran_data.append((row[0] if len(row) > 0 else '', '', line_num))
                                 else:
                                     tran_data.append((row[0], row[1], line_num))
                 except Exception as e:
                     print(f"ERROR: Failed to read translated file {tran_filepath}: {e}")
+                    failures += 1
+                    continue
+                
+                if tran_col_error:
                     failures += 1
                     continue
                 
