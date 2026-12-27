@@ -110,7 +110,7 @@ La pagherete tutti per quello che avete fatto!!!","……去死……去死…�
 bezahlen, was ihr getan habt!!!"
 37,3046,,Questo non va bene.,……這下不太妙。,,……이거 큰일이군,Das ist nicht gut.
 38,2020,,???,？？？,,???,???
-39,3046,,"Non lo capisci? Ha temporaneamente sotto controllo più di 40 studenti.","你還不懂嗎？
+39,3046,,Non lo capisci? Ha temporaneamente sotto controllo più di 40 studenti.,"你還不懂嗎？
 就算只是暫時的，但他可以一次
 操縱近40個人的身體喔？",,"모르겠냐?
 저 녀석은 일시적이지만 40명 가까운 인간의 몸을 조종할 수 있다고?","Verstehst du nicht? Er hat vorübergehend über
@@ -121,7 +121,7 @@ controllo su di me.",要是我，絕對不會給自己平常欺負的人那種�
 절대 저런 물건을 쥐여주지 않아","Wenn ich jemanden so schikanieren würde, würde
 ich nie zulassen, dass mein Opfer solche
 Kontrolle über mich hat."
-41,3046,,"Sembra che non sappiano nemmeno che lui può controllarli.",那些傢伙，對這事情的嚴重性——,,"저 녀석들, 그걸 알고――","Sie scheinen nicht zu wissen, dass er die
+41,3046,,Sembra che non sappiano nemmeno che lui può controllarli.,那些傢伙，對這事情的嚴重性——,,"저 녀석들, 그걸 알고――","Sie scheinen nicht zu wissen, dass er die
 Kontrolle über sie hat."
 42,3046,,"A giudicare da come si sono comportati prima, non
 sembrano avere la minima idea di come funzionino le spie...","……應該不懂。
@@ -241,7 +241,7 @@ die Brüstung. Schön ordentlich in einer Reihe."
 정신 나간 쥐 같지 않아?","Schaut genau hin. Ihr seht aus wie verrückt
 gewordene Lemminge, findet ihr nicht?"
 86,7320,,Chi vuole iniziare?,好啦～誰先呢？,,"자, 누구부터 갈까?",Wer will zuerst dran sein?
-87,7320,,"Lo so. Facciamo in ordine di appello. Abe è il primo.","對了，照姓名發音序順好了？
+87,7320,,Lo so. Facciamo in ordine di appello. Abe è il primo.,"對了，照姓名發音序順好了？
 從阿部開始吧。",,"그래, 이름순으로 할까.
 아베 군부터야","Ich weiß. Gehen wir nach dem Alphabet vor. Abe
 als Erster."
@@ -253,7 +253,7 @@ als Erster."
 93,7363,,Il m-mio corpo... È s-s-saltato giù dal tetto...,"我我我我我我的身體…
 從頂樓上跳跳跳跳跳下去……",,"나, 나, 내, 내 몸……이
 옥상에서, 뛰, 뛰어, 뛰어내렸……",M-Mein Körper ... E-Er ist vom Dach gesprungen ...
-94,7320,,E ora, i prossimi dieci.,再來10個人。,,다음 10명이야,Und jetzt die nächsten Zehn.
+94,7320,,"E ora, i prossimi dieci.",再來10個人。,,다음 10명이야,Und jetzt die nächsten Zehn.
 95,7320,,Eccoci.,跳～,,영차,Los geht’s.
 96,5004,,[1Tonfo tonfo tonfo],[1啪唰　啪唰　啪唰],,[1풀썩 풀썩 풀썩],"[1Rums, rums, rums!]"
 97,7321,,[1Tonfo tonfo tonfo],嗚哇啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊！！,,으아아아아아아아아아아아아아아아아아아아아아아아악!!,"[1Rums, rums, rums!]"
@@ -327,7 +327,7 @@ sicuramente la parola giusta.","讓全員無法反抗的這種作法，
 不是姑息是什麼？",,"전원을 저항할 수 없게 만들고 반격이라니
 얍삽 이외에 뭐가 있겠냐","Du hast dich gerächt, ohne ihnen die Chance zu
 geben, sich zu wehren. Das ist wirklich feige."
-125,3046,,"Nessuno potrebbe rispettarti per aver fatto una cosa del genere.","就算用這種做法來報復，
+125,3046,,Nessuno potrebbe rispettarti per aver fatto una cosa del genere.,"就算用這種做法來報復，
 ……也不會有人認同你。",,"이런 식으로 되갚아봐야
 ……아무도 너를 인정해주지 않는다",Für solch eine Tat kann dich niemand respektieren.
 126,7320,,E voi che ne sapete?! Non parlate come se mi conosceste!,不要突然跑出來，還說得好像很瞭解我一樣！,,갑자기 나타나서는 다 아는 척 지껄이지 마!,Was wisst ihr schon?!

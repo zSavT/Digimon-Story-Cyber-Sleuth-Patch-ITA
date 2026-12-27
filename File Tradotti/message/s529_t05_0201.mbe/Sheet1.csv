@@ -11,8 +11,8 @@ Steuerungssystem."
 5,7347,,Umm... Abbiamo premuto il pulsante del quarto piano.,那個～按了4樓的按鈕……,,"그러니까, 4층 버튼을 누르고…","Ähm. Wir haben auf den Knopf für den vierten Stock
 gedrückt."
 6,4338,,Tu o tua sorella?,按下按鈕的是姊姊嗎？,,버튼을 누른 건 언니였니?,Wer? Du oder deine Schwester?
-7,7347,,Volevo premerlo io, ma l'ha premuto lei.,我要按，可是姊姊按了。,,내가 누르려고 했고 언니가 눌렀어,"Ich wollte, aber sie hat gedrückt."
-8,4338,,"In che senso? Dobbiamo ricreare la situazione esatta.","嗯？怎麼回事？
+7,7347,,"Volevo premerlo io, ma l'ha premuto lei.",我要按，可是姊姊按了。,,내가 누르려고 했고 언니가 눌렀어,"Ich wollte, aber sie hat gedrückt."
+8,4338,,In che senso? Dobbiamo ricreare la situazione esatta.,"嗯？怎麼回事？
 不好好重現可不行呀……",,"응? 무슨 말이야?
 순서를 정확하게 재현해야 하는데","Wie meinst du das? Wir müssen es genau
 nachstellen."
@@ -65,7 +65,7 @@ Vier ..."
 엘리베이터가 움직였어",Hat wohl funktioniert. Der Aufzug bewegt sich.
 22,7347,,Si è fermato...,停下來了……,,멈춰버렸어…,Er hat angehalten ...
 23,4338,,Come procede il sistema di controllo dell'ascensore?,電梯管理系統狀態如何？,,엘리베이터의 관리 시스템은 어떻게 됐지?,Wie sieht das Steuerungssystem aus?
-24,4338,,"Un errore? C'è decisamente qualcosa di strano in corso.","出現錯誤嗎……
+24,4338,,Un errore? C'è decisamente qualcosa di strano in corso.,"出現錯誤嗎……
 看來系統果然有哪邊異常吧。",,"에러가 났다…고.
 역시 뭔가 이상이 있다는 뜻이로군","Ein Fehler? Hier geht eindeutig etwas Seltsames
 vor sich."

@@ -5,12 +5,12 @@ ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 Erika! Hör auf! Es tut mir leid!"
 2,2020,,Oh?!,！？！？,,!?!?,Nanu?!
 3,1392,,"Ah, [p]!",啊，[p]！,,앗! [p]!,"Ah, [p]!"
-4,1392,,"Sono io, Wormmon!
-Aiutami! Erika mi sta torturando!","是我啦！蟲蟲獸──！
+4,1392,,"Sono io, Wormmon! Aiutami!
+Erika mi sta torturando!","是我啦！蟲蟲獸──！
 快救我──！艾莉卡正準備要拷問我──！",,"나야! 추추몬이야!
 살려줘――! 에리카가 나를 고문해――!","Ich bin’s – Wormmon!
 Hilf mir! Erika quält mich!"
-5,3045,,"Te la sei cercata! È solo una piccola punizione.","……每次都講得這麼難聽，
+5,3045,,Te la sei cercata! È solo una piccola punizione.,"……每次都講得這麼難聽，
 我只是想懲罰一下你好不好。",,"…항상 남부끄러운 소리를 하네.
 약간 벌을 주고 있을 뿐이잖아","Du musst dich am Riemen reißen!
 Das ist nur eine kleine Erinnerung!"
@@ -45,13 +45,13 @@ Che ti serva da lezione!","叫你做病毒程式的人雖然是我，
 그 모습으로 좀 반성해","Ich hab gesagt, du sollst ihn erstellen,
 nicht mich damit infizieren!
 Lass dir das eine Lehre sein!"
-14,1392,,"Non arrabbiarti così! Ho solo usato i tuoi stessi ricordi!","妳也不用那麼生氣吧～！
+14,1392,,Non arrabbiarti così! Ho solo usato i tuoi stessi ricordi!,"妳也不用那麼生氣吧～！
 我還特地參考了艾莉卡的記憶耶～",,"그렇게 화내지 않아도 되잖아~!
 모처럼 에리카의 기억을 참고한 건데~","Werd doch nicht so wütend!
 Ich habe nur deine eigenen Erinnerungen verwendet!"
 15,3045,,Argh...,唔……,,윽……,Argh ...
 16,2020,,Hm?,？,,?,Hm?
-17,1392,,"Ma tu hai fatto la stessa cosa prima di fondare Hudie!","在hudie成立之前，
+17,1392,,Ma tu hai fatto la stessa cosa prima di fondare Hudie!,"在hudie成立之前，
 艾莉卡也做過一樣的事情喔。",,"후디에가 만들어지기 전에
 에리카도 똑같은 짓을 했었어","Aber du hast das Gleiche getan, bevor du mit
 Hudie angefangen hast!"
@@ -69,7 +69,7 @@ Erano tutti rosa...","你問變成什麼樣子的點陣圖？
 當然是那個啦，粉紅色的――",,"무슨 도트로 바꿨냐고?
 그거야 그거지. 핑크 토――","Was für Pixel-Art, fragst du?
 Es waren alles rosa ..."
-21,3045,,Basta! Se dici un'altra parola, ti aggiungo anche la paralisi!,你再亂說話的話，我就再加上麻痺當懲罰喔……,,쓸데없는 소리를 하면 이번엔 마비를 추가하겠어…,Das reicht! Nächstes Mal lähme ich dich auch!
+21,3045,,"Basta! Se dici un'altra parola, ti aggiungo anche la paralisi!",你再亂說話的話，我就再加上麻痺當懲罰喔……,,쓸데없는 소리를 하면 이번엔 마비를 추가하겠어…,Das reicht! Nächstes Mal lähme ich dich auch!
 22,1392,,"Perché non posso dirlo?!
 All'epoca, Erika, pensavi fosse un capolavoro! Lo so io!","為什麼不可以說！？
 艾莉卡明明也覺得那實在是太棒了對吧？
@@ -93,7 +93,7 @@ aber ich würde diese Zeit am liebsten vergessen."
 25,3045,,"Cerca di ordinare i ricordi in ordine cronologico, okay?",好好照時間排一排，整理一下記憶吧。,,시계열을 따라 기억을 정리해봐,"Sieh dir die Erinnerungen in chronologischer
 Reihenfolge an, okay?"
 26,1392,,Eh? È troppo difficile...,？？　太難了啦……,,?? 어려워…,Hä? Das ist schwierig ...
-27,3045,,"Uff... da quando in qua sei diventato più bravo di me a cercare nei miei ricordi...?","唉……不知從什麼時候開始，
+27,3045,,Uff... da quando in qua sei diventato più bravo di me a cercare nei miei ricordi...?,"唉……不知從什麼時候開始，
 那孩子比我還會搜尋我的記憶了……",,"하아… 어느 틈엔가 나보다 내 기억의 검색이
 정교해져버리다니……","Wow, du bist besser darin, meine Erinnerungen
 zu sortieren, als ich selbst ..."
@@ -142,7 +142,7 @@ Posso venire anch'io?","艾莉卡，那我呢？
 我也可以和你們一起工作吧。",,"에리카, 나는?
 나도 같이 해도 되지?","Erika, was ist mit mir?
 Darf ich auch mit?"
-46,3045,,"Mh... Solo se riesci a ripristinare tutti i miei dati immagine.","嗯……說的也是……如果圖檔數據
+46,3045,,Mh... Solo se riesci a ripristinare tutti i miei dati immagine.,"嗯……說的也是……如果圖檔數據
 全都復元的話就讓你去。",,그러네… 화상 데이터를 전부 복구할 수 있다면 좋아,"Hm ...
 Nur, wenn du alle meine Bilddaten
 wiederherstellen kannst."

@@ -33,7 +33,7 @@ viventi è un errore fin dal principio.","數碼寶貝是“工具”。
 把工具當作生物來對待，從一開始就是錯的。",,"디지몬은 ""툴""입니다.
 그걸 생물 취급하는 쪽이 뭔가를 착각하고 있는 겁니다","Digimon sind nur Tools. Sie wie Lebewesen zu
 behandeln, ergibt keinen Sinn."
-6,7238,,...A quanto pare, le nostre visioni sono incompatibili dalle fondamenta.,……我們的想法，似乎基礎上就有很大的不同啊。,,……아무래도 우리는 근본적으로 사고방식이 어긋난 모양이군,"Wie es aussieht, werden wir uns darüber nie
+6,7238,,"...A quanto pare, le nostre visioni sono incompatibili dalle fondamenta.",……我們的想法，似乎基礎上就有很大的不同啊。,,……아무래도 우리는 근본적으로 사고방식이 어긋난 모양이군,"Wie es aussieht, werden wir uns darüber nie
 einig."
 7,7240,,A quanto pare.,看來是這樣子。,,그런 것 같습니다,So scheint es.
 8,7238,,Allora le parole non servono più a niente!,那就不用再多說廢話了！,,그렇다면 이제 대화할 필요도 없지!,Dann gibt es nichts mehr zu sagen!
@@ -43,7 +43,8 @@ Liberate fino all'ultimo Digimon dalle gabbie!","上吧！　把數碼市場給�
 디지몬을 한 마리도 남김없이 풀어주는 거다!","Los! Zerstört den DigiMarkt! Befreit alle Digimon
 aus ihren Käfigen!"
 10,7240,,Respingeteli! Non lasciateli passare!,迎擊！　阻止他們！,,반격해! 그들을 저지한다!,Angriff! Haltet sie auf!
-11,2020,,(Lo scontro sta per esplodere...! Devo decidere da che parte stare, adesso!),"（戰鬥現在就要開始了……！
+11,2020,,"(Lo scontro sta per esplodere...!
+Devo decidere da che parte stare, adesso!)","（戰鬥現在就要開始了……！
 　現在得決定要幫助哪邊……！）",,"(전투가 당장이라도 시작될 것 같다…!
  어느 쪽을 편들지 지금 정해야 해…!)","(Gleich geht’s rund! Ich muss mich sofort für
 eine Seite entscheiden!) "
@@ -73,7 +74,8 @@ damit nicht durchkommen!"
 verlieren! Angriff!"
 19,7240,,Grazie per il tuo prezioso aiuto!,感謝您的幫助！,,가세해주셔서 감사합니다!,"Danke, dass du die richtige Entscheidung getroffen
 hast!"
-20,7238,,M-Ma stai scherzando...?! Perché ti sei schierato con loro?!,騙、騙人的吧……！　你怎麼去幫忙那邊啊！,,"거, 거짓말이지……! 어째서 그쪽에 붙는 거냐!","Unmöglich! Wie konntest du dich auf deren Seite
+20,7238,,"M-Ma stai scherzando...?!
+Perché ti sei schierato con loro?!",騙、騙人的吧……！　你怎麼去幫忙那邊啊！,,"거, 거짓말이지……! 어째서 그쪽에 붙는 거냐!","Unmöglich! Wie konntest du dich auf deren Seite
 schlagen? "
 21,7238,,"...E va bene, non fa differenza! Addosso!
 Spazziamo via loro e il mercato nero!","……這樣啊，那我也不管了！
@@ -88,7 +90,7 @@ standhaft, Leute!"
 23,7238,,Cosa?! Non avevi accettato la mia richiesta?!,咦！？　你不是接下我的委託喔！？,,뭐!? 우리 의뢰를 수락해준 게 아니었냐!,"Was? Du weigerst dich also, meinen Fall
 anzunehmen?"
 24,7240,,Me lo sentivo che sarebbe finita così.,……我就覺得，會是這種結果。,,……어쩐지 그럴 것 같았습니다,Das habe ich schon geahnt.
-25,7240,,"Poco male. Ce la sbrigheremo tra di noi.","這原本就是我們造成的問題，
+25,7240,,Poco male. Ce la sbrigheremo tra di noi.,"這原本就是我們造成的問題，
 就靠我們自己來解決吧。",,"애초부터 스스로 뿌린 씨였습니다.
 저희들만으로 결판을 내도록 하죠",Das macht nichts. Wir regeln das unter uns.
 26,7240,,"Avanti, Kotaro. Giura che se perdi non metterai mai
@@ -102,7 +104,7 @@ angreifst, falls du verlierst."
 Il DigiMarket chiude i battenti da oggi!","……是我贏了啊。
 數碼市場就到今天為止了。",,"……내 승리다.
 디지마켓은 오늘로 끝이다",Wir haben gewonnen! Der DigiMarkt ist weg!
-30,7242,,"Kotaro! Quello era l'ultimo hacker nemico!","光太郎先生！
+30,7242,,Kotaro! Quello era l'ultimo hacker nemico!,"光太郎先生！
 他是最後一個敵人駭客了！",,"코타로 씨!
 적 해커들은 그 녀석이 마지막입니다!",Kotaro! Das was der letzte von ihnen!
 31,7238,,Ottimo lavoro a tutti.,好，大家幹得好。,,그런가. 수고했다,Gut gemacht.
@@ -139,7 +141,7 @@ farsi queste domande. ...Addio.","算了，這不是把他們拿來做生意的�
 ……잘 있어라","Haha, so eine Frage hätte ich nie gestellt, als
 ich noch im Digimon-Geschäft war. Was soll’s.
 Leb wohl!"
-40,7238,,Oh, tu di Hudie... Sei rimasto a guardare?,喔，hudie的傢伙……你看到了嗎？,,"오, 후디에의…… 보고 있었냐?",Ah. Du von Hudie. Hast du zugesehen?
+40,7238,,"Oh, tu di Hudie... Sei rimasto a guardare?",喔，hudie的傢伙……你看到了嗎？,,"오, 후디에의…… 보고 있었냐?",Ah. Du von Hudie. Hast du zugesehen?
 41,7238,,"Eheheh... scusa se ti ho tirato in mezzo a questo casino!
 All'inizio ci ero rimasto male che non ci dessi una mano...","嘿嘿……抱歉啊，把你捲進這種麻煩事！
 雖然我一開始也覺得，你沒來幫忙是在搞什麼啊…",,"헤헤…… 귀찮은 일에 휘말리게 해서 미안한걸!

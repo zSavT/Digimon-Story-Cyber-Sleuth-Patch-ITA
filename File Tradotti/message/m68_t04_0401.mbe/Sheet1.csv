@@ -125,7 +125,7 @@ Stai diventando autorevole, eh?","喔喔，乾淨俐落。嘿嘿……不愧是�
 ein guter Anführer!"
 36,3046,,...,…………,,…………,...
 37,3046,,Mi dispiace...,……對不起。,,……미안하다,Tut mir leid ...
-38,3012,,...Che schifo, ti scusi così onestamente.,…………你道歉得這麼坦率，感覺好噁心啊。,,"…………뭐야, 솔직하게 사과하는 것도 기분 나쁜걸",Diese Entschuldigung ändert nichts.
+38,3012,,"...Che schifo, ti scusi così onestamente.",…………你道歉得這麼坦率，感覺好噁心啊。,,"…………뭐야, 솔직하게 사과하는 것도 기분 나쁜걸",Diese Entschuldigung ändert nichts.
 39,3012,,"Ah, lascia perdere!
 Non sono venuta qui per rinvangare il passato.","啊～算了！
 我也不是來這裡和你翻舊帳的。",,"아~ 이제 아무래도 좋아예!
@@ -201,7 +201,7 @@ um EDEN, während sie unterwegs ist."
 Verschlinger aus dem Weg räumen würde, sollte
 alles wieder normal werden, richtig?"
 62,3046,,Probabilmente.,應該是吧。,,아마도 말이지,Das hoffen wir.
-63,3012,,Mmh... da lì, forse si può entrare.,……如果是那裡，應該可以登入。,,……거기에서라면 갈 수 있을지도 모르군예,Hm ... Es könnte funktionieren ...
+63,3012,,"Mmh... da lì, forse si può entrare.",……如果是那裡，應該可以登入。,,……거기에서라면 갈 수 있을지도 모르군예,Hm ... Es könnte funktionieren ...
 64,1392,,Hai un'idea?,妳有辦法嗎？,,짐작 가는 곳이 있어?,Hast du eine Idee?
 65,3012,,"Il laboratorio sotterraneo del nuovo municipio di Roppongi...
 La macchina per il login che si trova lì... forse.","六本木新都廳的地下研究所──
@@ -216,7 +216,7 @@ in modo che la signorina Yuuko potesse accedere a EDEN come ""YUGO"".","悠子�
 통상 로그인 권한과 다른 라인으로 구축되어 있습니다","Sie unterscheidet sich von anderen Geräten mit
 normalem Einlogg-Vorgang. Sie diente dazu, dass
 Yuuko sich in EDEN als Yuugo einloggen konnte."
-68,3012,,Se c'è una speranza, è quella macchina.,要說哪裡有希望的話，也只有那台機器了。,,희망이 있다면 그 머신밖에 없지요,"Wenn es überhaupt Hoffnung gibt, dann ist
+68,3012,,"Se c'è una speranza, è quella macchina.",要說哪裡有希望的話，也只有那台機器了。,,희망이 있다면 그 머신밖에 없지요,"Wenn es überhaupt Hoffnung gibt, dann ist
 diese Maschine der Schlüssel."
 69,3012,,"È un luogo sgradevole, dove la signorina Yuuko ha solo sofferto.
 A dire il vero, non vorrei avvicinarmici, ma...","悠子大人曾經在那個地方吃過大虧，
@@ -230,8 +230,9 @@ Vero, leader?","但既然有一絲可能性的話，就去看看吧！
 괜찮지, 리더!","Solange es eine Chance auf Erfolg gibt, dann gehen
 wir! Einverstanden, Anführer?"
 71,3012,,C'è solo un problema.,……說是這麼說，但是有個問題。,,…그렇지만 문제는 한 가지,Es gibt nur ein Problem.
-72,3012,,"Qualche giorno fa, al nuovo municipio è apparso un Digimon gigante.
-Ora è sotto la giurisdizione della squadra di difesa.","前幾天出現了一隻巨大數碼寶貝，
+72,3012,,"Qualche giorno fa, al nuovo municipio è apparso
+un Digimon gigante. Ora è sotto la giurisdizione
+della squadra di difesa.","前幾天出現了一隻巨大數碼寶貝，
 現在新都廳被納入防衛隊的管理了。",,"신 도청은 몇일 전에 거대한 디지몬이 출현해서
 방위대의 관리하에 있습니다","An der Zentrale ist vor ein paar Tagen ein
 Riesendigimon erschienen. Die Schutzpolizei hat
@@ -241,7 +242,8 @@ Dovremo usare un'altra via: il sottopassaggio di Nakano.","我們不可能直接
 得從其他道路──中野地下道通過才行。",,"정면에서부터 안으로 들어가는 것은 무리…
 나카노 지하도―― 다른 통로를 통해 갈 필요가 있지요","Durch den Eingang kommen wir nicht rein ...
 Wir müssen durch die Nakano-Unterführung."
-74,3046,,In tal caso, è probabile che il laboratorio sia pesantemente sorvegliato dalla squadra di difesa, indipendentemente dal percorso che prendiamo...,"但如果是這樣，不管我們選了哪條路進去，
+74,3046,,"In tal caso, è probabile che il laboratorio sia pesantemente sorvegliato
+dalla squadra di difesa, indipendentemente dal percorso che prendiamo...","但如果是這樣，不管我們選了哪條路進去，
 防衛隊有可能已經在研究所裡佈署了嚴密的警備吧……",,"그렇다면 어차피 연구소 안에도 방위대가 경비를
 단단히 하고 있을 가능성이 있군…","Das könnte bedeuten, dass im Labor Wachen
 stationiert sind."

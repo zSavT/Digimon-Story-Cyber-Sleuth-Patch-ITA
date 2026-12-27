@@ -2,7 +2,7 @@ ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 1,3047,,Argh!,嗚哇──！！,,우왁―――!!,Argh!
 2,3046,,Questa volta... abbiamo vinto noi.,看來這次……是我們的勝利。,,이번엔……우리의 승리로군,Dieses Mal haben wir gewonnen ...
 3,2020,,?!?!,！？！？,,!?!?,?!?!
-4,3047,,Ehi, te la sei presa comoda...,喔，你慢死了…,,"느, 늦었잖아 너…",Hallo. Du hast dir reichlich Zeit gelassen ...
+4,3047,,"Ehi, te la sei presa comoda...",喔，你慢死了…,,"느, 늦었잖아 너…",Hallo. Du hast dir reichlich Zeit gelassen ...
 5,3047,,Non lo capisci?! Shinonome ha assunto Ryuji!,"沒有什麼好解釋的啦……！
 龍司那傢伙被東雲雇用了……！",,"보이는 그대로야…!
 류지 자식, 시노노메에게 고용되어 있었어…!","Kapierst du es nicht?! Shinonome hat Ryuji
@@ -89,8 +89,8 @@ era sbalorditivo!","嗯。
 今井千歲技巧性的戰鬥方式也很出色！！",,"응.
 이마이 치토세의 테크니컬한 전투 방식도 훌륭했지!!","Und Chitose Imais Kampfstil zeigte eine exquisite
 Technik!"
-31,7378,,"Esatto, è stato esaltante! Mi ha ricordato l'emozione che provai
-la prima volta che ho programmato.","是的，看著心情也不禁激動了起來！
+31,7378,,"Esatto, è stato esaltante! Mi ha ricordato l'emozione
+che provai la prima volta che ho programmato.","是的，看著心情也不禁激動了起來！
 讓我想起了第一次組程式時那種快樂的感覺……",,"예, 보고 있었더니 가슴이 두근거렸습니다!
 처음 프로그램을 짜던 시절의 즐거움을 떠올렸다고 할까…","Das war großartig! Es hat mich daran erinnert, wie
 spannend es war, zum ersten Mal ein Programm
@@ -114,7 +114,7 @@ Senza scherzi, lo prometto.","事到如今還這樣拜託或許很奇怪……
 dürfen wir in der letzten Runde antreten?
 Ohne Schummelei, ich verspreche es."
 35,7374,,Shinonome...,東雲……,,시노노메 군……,Shinonome ...
-36,7374,,Certo, non desidero altro!,嗯，當然好，我求之不得！,,"응, 물론. 바라는 바야!",Nichts wäre mir lieber!
+36,7374,,"Certo, non desidero altro!",嗯，當然好，我求之不得！,,"응, 물론. 바라는 바야!",Nichts wäre mir lieber!
 37,7374,,"Scusate, potete annullare il resto del caso?
 Forza, Shinonome! L'ultimo round sta per iniziare!","不好意思，我們的委託就到此為止！
 東雲，抓緊時間！　最後一戰要開始了喔！",,"죄송합니다. 저희들의 의뢰는 이걸로 충분합니다!
