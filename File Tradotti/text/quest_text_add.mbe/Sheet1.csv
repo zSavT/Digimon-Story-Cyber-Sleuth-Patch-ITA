@@ -74,10 +74,9 @@ zur Ebene 3 von Kowloon."
 72,,Metti in mostra l'allenamento di Ciel & Blanc.,讓漆黑跟雪白見識特訓成果,Metti in mostra l'allenamento di Ciel & Blanc.,느와르와 블랑에게 특훈의 성과를 보여주자.,Zeig das Training von Ciel & Blanc vor.
 80,,Battaglia per DigiMarket,數碼市場存活戰爭,,디지마켓 존속 전쟁,Kampf um den DigiMarkt
 81,,Erika,艾莉卡,,에리카,Erika
-82,,"Casi presentati sia da chi è contrario che da chi
-è
-a favore di DigiMarket. Che
-seccatura. [p] potrebbe davvero essere d'aiuto.","同時來了數碼市場保存派與廢除派的委託
+82,,"Casi presentati sia da chi è contrario che da chi è
+a favore di DigiMarket. Che seccatura.
+[p] potrebbe davvero essere d'aiuto.","同時來了數碼市場保存派與廢除派的委託
 狀況變得麻煩了啊
 [p]能夠接下委託就太好了",,"디지마켓의 폐지파와 존속파의 의뢰가 겹쳐서
 귀찮은 상황이 되어버렸어.
@@ -774,9 +773,8 @@ Kamishiro",到神代企業營運總部詢問詳情,,카미시로 본사에서 �
 875,,Sconfiggi Puppetmon,打倒木偶獸,,피노키몬을 쓰러뜨리자,Besiege Puppetmon.
 880,,Acquario blu,憂鬱的水族館,,블루한 수족관,Blaues Aquarium
 881,,"Mizushita, Direttore Acquario",池袋水族館館長-水下-,,이케부쿠로 수족관 관장 미즈시타,"Mizushita, Dir. Aquarium"
-882,,"Le persone che ascoltano il sistema audio
-dell'acquario iniziano a piangere e diventano
-apatiche. Scopri qual è la
+882,,"Le persone che ascoltano il sistema audio dell'acquario
+iniziano a piangere e diventano apatiche. Scopri qual è la
 causa di questo fenomeno.","發生了聽到水族館館內廣播的人
 突然開始哭泣，變得渾身無力的奇怪現象
 請你們查明原因",,"수족관 관내 방송을 들은 사람들이 갑자기 울기 시작하거나
@@ -793,8 +791,7 @@ dafür heraus."
 900,,Reparto di corridoio,迴廊病房,,회랑 병동,Krankenhausflure
 901,,Matayoshi,又吉,,마타요시,Matayoshi
 902,,"Non posso scrivere niente, ma aiutateci a trovare
-le
-persone scomparse il prima possibile!","雖然不能寫出詳情，但希望你們來幫忙找出失蹤的人
+le persone scomparse il prima possibile!","雖然不能寫出詳情，但希望你們來幫忙找出失蹤的人
 要是能盡早接下委託就太好了",,"자세히는 못 적지만, 행방불명이 된 사람의 탐색을 도와줬으면 한다.
 가능한 빨리 받아주면 고맙겠다.","Ich kann nichts schreiben, aber wir
 müssen Vermisste finden!"
@@ -1175,8 +1172,7 @@ heil mich doch jemand!"
 1280,,Invito all'abisso,前往深淵的邀請,,심연으로의 초대,Einladung in den Abgrund
 1281,,Mirei Mikagura,御神樂米蕾,,미카구라 미레이,Mirei Mikagura
 1282,,"Onde di malvagità sono state rilevate nelle
-profondità del Cyberspazio e si stanno
-intensificando
+profondità del Cyberspazio e si stanno intensificando
 nel tempo. Scopri cosa le sta causando.","在電腦空間的最深處，察覺到了邪惡的波動
 這波動隨著時間不斷地增大著
 你能找出這波動的真面貌嗎？",,"전뇌공간 깊숙한 곳에서 사악한 파동을 감지했어.
@@ -1226,7 +1222,7 @@ I Digimon di tipo Terra dovrebbero essere utili.","他們是使用大量雷屬�
 用土屬性的數碼寶貝應該會很有利",,"전기 계열 디지몬을 많이 쓰는 팀이네
 땅 계열 디지몬이 있으면 유리하게 될 것 같아","Das Team mit den Elektro-Digimon?
 Erd-Digimon sind effektiv dagegen."
-1320,,Cattura del territorio: Orecchio di gatto,領域爭奪戰：萌萌貓耳,,엠블럼 쟁탈전 : 캣 이어,Revierübernahme: Cat Ear
+1320,,Cattura del territorio: Cat Ear,領域爭奪戰：萌萌貓耳,,엠블럼 쟁탈전 : 캣 이어,Revierübernahme: Cat Ear
 1321,,Fei,菲,,페이,Fei
 1322,,"Cat Ear sta cercando di occupare parte
 di EDEN. Puoi occupartene, vero?","打算佔據EDEN一部分的
@@ -1242,19 +1238,15 @@ troverai ad affrontare una dura battaglia.","要是看他們的數碼寶貝很�
 꽤 고전할 수도 있어","Wenn du niedliche Digimon unterschätzt,
 wird das ein harter Kampf für dich."
 1325,,Hacker esperto,情報通的Zaxon駭客,,정보통 잭슨 해커,Gebildeter Hacker
-1326,,"Usano molti Digimon di tipo Antivirus. Quelli di
-tipo
-Dati sono avvantaggiati, ma fai attenzione al
-leader.","他們是使用許多疫苗種數碼寶貝的隊伍
+1326,,"Usano molti Digimon di tipo Antivirus. Quelli di tipo Dati
+sono avvantaggiati, ma fai attenzione al leader.","他們是使用許多疫苗種數碼寶貝的隊伍
 用資料種的數碼寶貝會很有利……但要注意隊長",,"백신종 디지몬을 많이 쓰는 팀이네
 데이터종이 유리하지만…리더는 신중하게 골라","Sie benutzen Serum-Dig. Mit Datei-Dig. hast
 du Vorteile, aber Vorsicht vor dem Anführer."
 1340,,Cattura del territorio: cameriere mascherate,領域爭奪戰：假面女僕,,엠블럼 쟁탈전 : 마스크 메이드,Revierübernahme: Masked Maids
 1341,,Fei,菲,,페이,Fei
-1342,,"Tutti prendono in giro Zaxon. Cosa succederà
-quando
-saremo nei paraggi? Fategli sapere che sono
-stati avvertiti.","你們這群人，居然敢小看Zaxon……
+1342,,"Tutti prendono in giro Zaxon. Cosa succederà quando
+saremo nei paraggi? Fategli sapere che sono stati avvertiti.","你們這群人，居然敢小看Zaxon……
 就讓他們徹底瞭解一下
 惹惱我們會有什麼樣的下場",,"이놈이고 저놈이고, 잭슨을 얕보다니…
 내한테 대들믄 어떻게 되는지
@@ -1263,16 +1255,13 @@ wir da sind? Verpass ihnen einen
 Denkzettel."
 1343,,Forte mal di testa,頭痛好痛啊,,두통이 아파,Kopfschmerzen
 1344,,"Tutti questi piccoli attacchi, che rendono le
-cose
-pazze, sono esasperanti!","居然一直用引發異常狀態的攻擊
+cose pazze, sono esasperanti!","居然一直用引發異常狀態的攻擊
 一直用個不停，超火大的啊！",,"상태 이상을 일으킬 듯한 공격만
 찔끔찔끔해대니 빡친다고!","Diese ständigen kleinen Angriffe machen
 mich wahnsinnig!"
 1345,,Hacker esperto,情報通的Zaxon駭客,,정보통 잭슨 해커,Gebildeter Hacker
-1346,,"Hanno molti Digimon di tipo Virus e attributo
-Oscurità.
-Usa Digimon di tipo Antivirus o attributo Luce per
-avere un vantaggio.","他們有非常多的病毒種及闇屬性的數碼寶貝
+1346,,"Hanno molti Digimon di tipo Virus e attributo Oscurità.
+Usa Digimon di tipo Antivirus o attributo Luce per avere un vantaggio.","他們有非常多的病毒種及闇屬性的數碼寶貝
 用疫苗種或光屬性的數碼寶貝便十分有利",,"바이러스종인 암속성 디지몬을 많이 데리고 다니는 듯해
 백신종에 광속성이라면 압도적으로 유리해","Viele Dunkelheit-Digimon des Virustyps.
 Serum-Licht-Digimon helfen."
@@ -1364,19 +1353,16 @@ ai dinosauri. Sembrano piuttosto potenti!","他們是用恐龍大小的巨大數
 뭔가 박력 있어서 강해 보였어","Das Team benutzt große Digimon, wie
 Dinosaurier. Sieht stark aus!"
 1425,,Hacker esperto,情報通的Zaxon駭客,,정보통 잭슨 해커,Gebildeter Hacker
-1426,,"Hanno un team bilanciato, quindi è difficile
-preparare una contromisura. I Digimon di tipo
-Libero
-possono combattere senza preoccuparsi delle
-affinità.","他們有著相當平衡的隊伍，不好採取對策
+1426,,"Hanno un team bilanciato, quindi è difficile preparare una
+contromisura. I Digimon di tipo Libero possono combattere
+senza preoccuparsi delle affinità.","他們有著相當平衡的隊伍，不好採取對策
 但用自由種就能不用在意相性來進行戰鬥",,"종족을 밸런스 좋게 갖추고 있으니까 대책을 세우기 어려울지도
 프리종이라면 상성에 신경 쓰지 않고 싸울 수 있어","Verschiedenste Digimon, also ist die
 Strategie schwer. Freie sind besser."
 1440,,Cattura del territorio: Akiba Flannel,領域爭奪戰：秋葉格紋,,엠블럼 쟁탈전 : 아키바 플란넬,Revierübernahme: Akiba Flannel
 1441,,Fei,菲,,페이,Fei
-1442,,"Più idioti ci sono a Kowloon, più
-lavoro c'è! È per questo che siete
-qui! Spaccateli!","Kowloon的笨蛋增加，工作也就增加了真是困擾
+1442,,"Più idioti ci sono a Kowloon, più lavoro c'è!
+È per questo che siete qui! Spaccateli!","Kowloon的笨蛋增加，工作也就增加了真是困擾
 就是為了這種時候才找你們的吧？
 麻煩你們去做準備喔",,"쿠롱에 바보가 늘면 일이 늘어서 곤란합니더.
 이런 때를 위한 당신들이재?
@@ -1391,8 +1377,7 @@ Arrabbiarsi, ricordare le nostre perdite!","這群傢伙比想像中還強還棘
 Ich denke an unsere Verluste!"
 1445,,Hacker esperto,情報通的Zaxon駭客,,정보통 잭슨 해커,Gebildeter Hacker
 1446,,"È un team forte che sfrutta bene le abilità di
-supporto.
-Se riesci a bloccarle, dovresti vincere più
+supporto. Se riesci a bloccarle, dovresti vincere più
 facilmente.","他們是能活用輔助技能的強悍隊伍
 只要封鎖住輔助技能，應該能打得比較輕鬆",,"서포트 스킬을 잘 다루는 강한 팀인 모양이야
 서포트 스킬을 막으면 싸우기 쉬울 듯해","Zähes Team mit guter Unterstützung.
@@ -1422,9 +1407,8 @@ Un Digimon di tipo Dati sarebbe utile.","他們是使用許多強大疫苗種數
 wären hier nützlich."
 1480,,Cattura del territorio: Steam Dealer,領域爭奪戰：蒸氣領薪族,,엠블럼 쟁탈전 : 스팀리맨,Revierübernahme: Steam Dealers
 1481,,Fei,菲,,페이,Fei
-1482,,"Questi strani hacker stanno
-spadroneggiando su EDEN. Jimiken era già
-abbastanza stronzo. Finiteli.","EDEN裡有越來越多打扮奇特的駭客了
+1482,,"Questi strani hacker stanno spadroneggiando su
+EDEN. Jimiken era già abbastanza stronzo. Finiteli.","EDEN裡有越來越多打扮奇特的駭客了
 那種假貨，光有吉米肯一個就夠多了
 去把他們徹底擊倒吧",,"개그 해커팀이 EDEN에 활개 치고 있습니더.
 짝퉁은 지미켄 하나도 충분히 많지예.
@@ -2286,8 +2270,7 @@ Bereich. Verhindere ein Chaos."
 2410,,Vai all'Area Libera.,前往自由區域,,프리 에어리어로 향하자.,Geh zum Freien Bereich.
 2420,,Sconfiggi l'amante Waifu Kazuhisa!,討伐最愛二次元老婆的和久吧！,,전뇌 신부를 좋아하는 카즈히사를 토벌해라!,Schlag den Waifu liebenden Kazuhisa!
 2421,,Mirei Mikagura,御神樂米蕾,,미카구라 미레이,Mirei Mikagura
-2422,,"I Digimon hanno trovato degli hacker nella lista
-nera.
+2422,,"I Digimon hanno trovato degli hacker nella lista nera.
 Su Under Kowloon Lv. 5. Waifu? Cosa significa?","數碼寶貝找出被列入黑名單的駭客了喔
 看來他在Under Kowloon Lv.5
 二次元老婆……？　說實在我不懂他在說什麼呢",,"디지몬들이 블랙리스트 해커를 발견했어.
@@ -2323,9 +2306,8 @@ nicht schön."
 2450,,Vai a Shibuya.,前往涉谷,,시부야로 향하자.,Geh nach Shibuya.
 2460,,Sconfiggi Power Sleuth Junki!,討伐力量探索者純喜吧！,,힘의 탐구자 쥰키를 토벌해라!,Schlag Super-Detektiv Junki!
 2461,,Mirei Mikagura,御神樂米蕾,,미카구라 미레이,Mirei Mikagura
-2462,,"I Digimon hanno trovato degli
-hacker nella lista nera. A Ueno. Usa i
-tuoi poteri!","數碼寶貝找出被列入黑名單的駭客了喔
+2462,,"I Digimon hanno trovato degli hacker nella lista nera.
+A Ueno. Usa i tuoi poteri!","數碼寶貝找出被列入黑名單的駭客了喔
 看來他在上野的樣子
 請你想點辦法吧",,"디지몬들이 블랙리스트 해커를 발견했어.
 아무래도 우에노에 있는 모양이야.
