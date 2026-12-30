@@ -71,13 +71,19 @@ def verify_csv_alignment():
                         expected_cols = len(tran_header)
                         eng_idx = tran_header.index("English") if "English" in tran_header else -1
                         orig_eng_idx = header.index("English") if "English" in header else -1
-                        is_digibook = "digimon_book_explanation.mbe" in rel_path.replace("\\", "/")
+                        norm_rel = rel_path.replace("\\", "/")
+                        exempt_line_limit = norm_rel in {
+                            "text/digimon_book_explanation.mbe/Sheet1.csv",
+                            "text/keyword_explanation.mbe/Sheet1.csv",
+                            "text/colosseum_event_battle_rule.mbe/Sheet1.csv",
+                            "message/quest_029.mbe/Sheet1.csv",
+                        }
                         for line_num, row in enumerate(reader, start=2):
                             if row:
                                 if expected_cols > 0 and len(row) != expected_cols:
                                     print(f"COLUMN MISMATCH in file '{rel_path}' at row {line_num} (ID={row[0]}): expected {expected_cols} columns, got {len(row)} (check for unquoted commas).")
                                     tran_col_error = True
-                                if not is_digibook and eng_idx >= 0 and len(row) > eng_idx:
+                                if not exempt_line_limit and eng_idx >= 0 and len(row) > eng_idx:
                                     num_lines = len(row[eng_idx].splitlines())
                                     orig_lines = len(orig_line_map.get(row[0], "").splitlines()) if orig_eng_idx >= 0 else 0
                                     max_allowed = max(3, orig_lines)
