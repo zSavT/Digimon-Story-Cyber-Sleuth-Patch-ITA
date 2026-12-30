@@ -3401,7 +3401,7 @@ Delikatessen stammt von Fischen?"
 10151,,Commercio di denaro reale,現金交易……,,리얼 머니 트레이드…,Handel mit echtem Geld
 10152,,Sindrome di EDEN,EDEN症候群……,,EDEN 증후군…,EDEN-Syndrom
 10153,,Incursione nell'account,狩獵帳號……,,계정 사냥…,Kontendiebstahl
-10154,,DigiMercato,數碼市場！,,디지마켓이다!,DigiMarkt
+10154,,DigiMarket,數碼市場！,,디지마켓이다!,DigiMarkt
 10155,,DigiAsta,數碼拍賣吧,,디지옥션이네,Digiauktion
 10156,,Negozio di Digimon,數碼商店嗎？,,디지몬숍이려나?,Digimonladen
 10157,,ERIKA,ERIKA吧,,ERIKA려나,ERIKA
@@ -4123,7 +4123,7 @@ Nicht schlecht!"
 12050,,"""Rosso""... Corretto. Non male!",「紅色」……答對了。厲害,,「빨간색」…정답이다. 제법이군.,„Rot“ ... Richtig. Nicht schlecht!
 12051,,"""Furto di account""... Esatto. Non male!",「狩獵帳號」……答對了。厲害,,「계정 사냥」…정답이다. 제법이군.,"„Kontendiebstahl“ ... Richtig.
 Nicht schlecht!"
-12052,,"""DigiMercato""... Corretto. Non male!",「數碼市場」……答對了。厲害,,「디지마켓」…정답이다. 제법이군.,"„DigiMarkt“ ... Richtig.
+12052,,"""DigiMarket""... Corretto. Non male!",「數碼市場」……答對了。厲害,,「디지마켓」…정답이다. 제법이군.,"„DigiMarkt“ ... Richtig.
 Nicht schlecht!"
 12053,,"""VIP""... Esatto. Non male!",「VIP」……答對了。厲害,,「VIP」…정답이다. 제법이군.,"„VIP“ ... Richtig.
 Nicht schlecht!"
@@ -4603,7 +4603,7 @@ Die Antwort ist „Käsebombe“!"
 14051,,"Correctamundo! La risposta è ""Furto di account""!",答對了！　答案是「狩獵帳號」！,,정답이야! 답은「계정 사냥」.,"Korrekto! Die Antwort ist
 „Kontendiebstahl“!"
 14052,,"Correctamundo! La risposta è
-""Digimercato""!",答對了！　答案是「數碼市場」！,,정답이야! 답은「디지마켓」.,Korrekto! Die Antwort ist „DigiMarkt“!
+""DigiMarket""!",答對了！　答案是「數碼市場」！,,정답이야! 답은「디지마켓」.,Korrekto! Die Antwort ist „DigiMarkt“!
 14053,,"Correctamundo! La risposta è ""VIP""!",答對了！　答案是「VIP」！,,정답이야! 답은「VIP」.,Korrekto! Die Antwort ist „VIP“!
 14054,,"Correctamundo! La risposta è ""Memetan""!",答對了！　答案是「小梅梅」！,,정답이야! 답은「메메땅」.,Korrekto! Die Antwort ist „Memetan“!
 14055,,"Correctamundo! La risposta è ""Malva""!",答對了！　答案是「淡紫色」！,,정답이야! 답은「엷은 자줏빛」.,"Korrekto! Die Antwort ist
@@ -6552,7 +6552,7 @@ Beim nächsten Mal!"
 Ci riuscirai la prossima volta!","可惜...答案是「狩獵帳號」
 下次要答對喔",,유감이야… 답은「계정 사냥」. 다음엔 맞추도록 해.,"Verflixt, die Antwort ist
 „Kontendiebstahl“. Beim nächsten Mal!"
-24052,,"Accidenti, la risposta è ""DigiMercato"".
+24052,,"Accidenti, la risposta è ""DigiMarket"".
 Ci prenderai alla prossima!","可惜...答案是「數碼市場」
 下次要答對喔",,유감이야… 답은「디지마켓」. 다음엔 맞추도록 해.,"Verflixt, die Antwort ist „DigiMarkt“.
 Beim nächsten Mal!"
