@@ -32,16 +32,20 @@ def verify_csv_alignment():
                 
                 # Read original (ID and Speaker columns for all rows)
                 orig_data = []
+                orig_line_map = {}
                 try:
-                    with open(orig_filepath, 'r', encoding='utf-8', newline='') as f:
+                    with open(orig_filepath, 'r', encoding='utf-8-sig', newline='') as f:
                         reader = csv.reader(f)
                         try:
                             header = next(reader) # skip header
                         except StopIteration:
-                            pass
+                            header = []
+                        orig_eng_col = header.index("English") if "English" in header else -1
                         
                         for line_num, row in enumerate(reader, start=2):
                             if row:
+                                if orig_eng_col >= 0 and len(row) > orig_eng_col:
+                                    orig_line_map[row[0]] = row[orig_eng_col]
                                 if len(row) < 2:
                                     print(f"WARNING: Row {line_num} in original file '{rel_path}' has fewer than 2 columns.")
                                     # Still append whatever is there to compare
@@ -65,11 +69,21 @@ def verify_csv_alignment():
                             tran_header = []
                         
                         expected_cols = len(tran_header)
+                        eng_idx = tran_header.index("English") if "English" in tran_header else -1
+                        orig_eng_idx = header.index("English") if "English" in header else -1
+                        is_digibook = "digimon_book_explanation.mbe" in rel_path.replace("\\", "/")
                         for line_num, row in enumerate(reader, start=2):
                             if row:
                                 if expected_cols > 0 and len(row) != expected_cols:
                                     print(f"COLUMN MISMATCH in file '{rel_path}' at row {line_num} (ID={row[0]}): expected {expected_cols} columns, got {len(row)} (check for unquoted commas).")
                                     tran_col_error = True
+                                if not is_digibook and eng_idx >= 0 and len(row) > eng_idx:
+                                    num_lines = len(row[eng_idx].splitlines())
+                                    orig_lines = len(orig_line_map.get(row[0], "").splitlines()) if orig_eng_idx >= 0 else 0
+                                    max_allowed = max(3, orig_lines)
+                                    if num_lines > max_allowed:
+                                        print(f"LINE LIMIT EXCEEDED in file '{rel_path}' at row {line_num} (ID={row[0]}): {num_lines} lines (max {max_allowed} allowed).")
+                                        tran_col_error = True
                                 if len(row) < 2:
                                     tran_data.append((row[0] if len(row) > 0 else '', '', line_num))
                                 else:

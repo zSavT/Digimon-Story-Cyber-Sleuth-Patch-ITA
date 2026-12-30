@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 100,9101,,"Cosa sta succedendo? Una specie di promozione per un film
 di effetti speciali?","這、這是什麼……？
 是特攝電影的宣傳之類的東西嗎……？",,"뭐, 뭐야, 이거…? 특수 촬영 영화의 선전 같은 거겠지…?","Was ist los? Ist das Werbung für einen Film mit
@@ -98,8 +98,7 @@ che non si siano fatti male più persone.","明明發生了那麼大的爆炸，
 只有一些人而已。幾乎可以說是奇蹟了呢……",,"그렇게 굉장한 폭발이었는데 다행히 다친 사람이 좀 나온 정도로
 끝난 모양이야. 정말 기적 같은 일도 다 있네…","Das war eine unglaubliche Explosion. Ein Wunder,
 dass nicht mehr Leute verletzt wurden."
-202,9103,,"Ora c'è un enorme mostro sopra a tutto il
-Come se non bastasse tutto il resto, ora c'è
+202,9103,,"Come se non bastasse tutto il resto, ora c'è
 anche un enorme mostro. Non ne posso più!
 Capo! Credo sia arrivato il momento di dimettermi!","街道變得怪怪的還有巨大的怪物跑出來，
 我已經受夠了！店長！
@@ -132,7 +131,7 @@ mio manager se posso evacuare in periferia.","怪奇現象導致巨大生物出�
 지금 이 틈에 도시 주변으로 피난 가자고 사장님께 건의해볼까","Erst das seltsame Phänomen und jetzt ein riesiges
 Wesen. So kann ich nicht arbeiten. Ich frage den
 Chef, ob ich die Stadt verlassen darf."
-208,9109,,"Sono sicuro che la compagnia coprirà le spese di trasloco.",搬家的資金之類……有辦法向公司請款嗎……,,이사 수당 같은 걸…회사에서 받을 수는 없을까… ,"Die Firma wird die Kosten für die Verlegung sicher
+208,9109,,Sono sicuro che la compagnia coprirà le spese di trasloco.,搬家的資金之類……有辦法向公司請款嗎……,,이사 수당 같은 걸…회사에서 받을 수는 없을까… ,"Die Firma wird die Kosten für die Verlegung sicher
 übernehmen."
 209,9110,,"C'è il rischio che dei detriti cadano da
 questo edificio. Per favore, mantieni

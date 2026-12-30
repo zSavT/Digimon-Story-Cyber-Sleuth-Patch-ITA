@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 0,5004,,"Non li ho ancora trovati...
 Proverò a parlare con alcuni degli avatar EDEN qui!","還沒有找到那兩人……
 去問問在樓層裡的「EDEN化身」吧！",,"아직 두 사람을 찾지 못했어…
@@ -38,7 +38,7 @@ ci sei? Vai a controllare la lavagna.","你是急性子嗎？
 화이트보드를 체크하도록","Sei doch nicht so ungeduldig. Lern die Nachbarn
 kennen und erfahre dabei, wie Fälle ablaufen.
 Sieh dir das Schwarze Brett an."
-120,2000,,"È ora di andare a incontrare persone nell'edificio.",現在就在館內到處跟人打招呼吧。,,지금은 관내에서 인사를 하고 다니자,"Es wird Zeit, sich mit den Leuten im Gebäude zu
+120,2000,,È ora di andare a incontrare persone nell'edificio.,現在就在館內到處跟人打招呼吧。,,지금은 관내에서 인사를 하고 다니자,"Es wird Zeit, sich mit den Leuten im Gebäude zu
 unterhalten."
 130,2000,,"Oh-oh, non voglio farmi beccare.
 Immagino che non posso semplicemente passare di qui...",要避開守衛的監視才能自由通過呢……,,"보초에게 들키지 않도록 주의하지 않으면
@@ -149,8 +149,7 @@ all'Agenzia Investigativa Kuremi?","……咦？
 你是暮海偵探事務所的新員工？",,"…에?
 쿠레미 탐정사무소네의 신인?","... Hm?
 Du bist neu im Detektivbüro Kuremi?"
-1012,2100,,"In tal caso, sei anche tu un Nakanoite!
-In tal caso, anche tu sei di Nakano!
+1012,2100,,"In tal caso, anche tu sei di Nakano!
 Benvenuto a Broadway! È un posto un po' strano,
 ma molto interessante, non credi?","唉呀，這麼說，你也是這個中野的居民囉！
 歡迎來到百老匯！
@@ -221,7 +220,7 @@ Dovrò salvare [p] da qui dentro!","咦？　好奇怪，無法登出。
 總之，得去幫助[p]才行！",,"어라? 이상하네, 로그아웃을 할 수가 없어
 어쨌든 [p]를(을) 구하러 가야 해…!","Wie? Seltsam, ich kann mich nicht ausloggen.
 Dann muss ich [p] wohl von hier aus retten!"
-8000,4032,,"Wahh! State zitti! Sto giocando a nascondino!","哇哇！
+8000,4032,,Wahh! State zitti! Sto giocando a nascondino!,"哇哇！
 別出聲！我現在正在玩捉迷藏！",,"와앗!
 조용히 해! 지금 숨바꼭질을 하고 있으니까!","Wah!
 Sei ruhig! Ich spiele Verstecken!"
@@ -256,7 +255,7 @@ l'intervento di Arata fosse solo temporaneo...","這個登出區又故障了…�
 아라타가 고친 건 일시적이었던 걸까…","Dieser Ausloggbereich ist immer noch defekt.
 Aratas Lösung war wohl nur provisorisch ..."
 10020,2000,,Non c'è bisogno di andare alla stazione.,現在沒什麼特別的事要去車站那裡……,,지금 역에 볼일은 없어…,Ich muss jetzt nicht zum Bahnhof.
-10400,2000,,"Mi servirà una scheda IC per passare i cancelli.",要通過驗票口似乎需要IC卡……,,개찰구를 지나가려면 IC 카드가 필요한 모양이다…,"Ich brauche eine Chipkarte, um durch die Sperre
+10400,2000,,Mi servirà una scheda IC per passare i cancelli.,要通過驗票口似乎需要IC卡……,,개찰구를 지나가려면 IC 카드가 필요한 모양이다…,"Ich brauche eine Chipkarte, um durch die Sperre
 zu kommen."
 11500,2000,,"Immagino che la mia normale tessera IC di
 Shinjuku non funzioni in un mondo parallelo...","以前在新宿使用過的IC卡

@@ -30,7 +30,7 @@ Aber was ist das für ein Geruch?)"
 好像被電子鎖鎖住了。",,"……열리지 않는군요.
 전자록이 걸려있는 모양입니다","Geht nicht auf. Sieht nach einem elektronischen
 Schloss aus."
-19,2020,,(Allora lo hackererò!),（那就入侵，硬把門打開吧……！）,,(그렇다면 해킹으로 비집어 열어주지……!),(Dann werde ich es hacken!)
+19,2020,,(Allora la hackererò!),（那就入侵，硬把門打開吧……！）,,(그렇다면 해킹으로 비집어 열어주지……!),(Dann werde ich es hacken!)
 20,4121,,È inutile.,……不行啊。,,……소용없군요,Es bringt nichts.
 21,2020,,(Devo trovare un modo per aprirla!),（這樣的話，不管怎樣我都要打開……！）,,(이렇게 된 이상 무슨 짓을 해서라도 열어줄 테다……!),(Ich muss es irgendwie aufkriegen!)
 22,2020,,"(Ci deve essere un modo! Dopotutto, sono un hacker di EDEN!)","（答案一定不只一種！！
@@ -82,14 +82,14 @@ richtige Zeitpunkt für Scherze."
 警衛他們怎麼啦？",,"……어, 어라?
 경비원들이 어떻게 된 거죠?",Nanu? Was ist denn mit den Wachleuten passiert?
 45,2020,,...!!!,……！！,,……!!,...!
-46,4121,,"Huh? Parlarne dopo? Sì, hai ragione.
+46,4121,,"Eh? Parlarne dopo? Sì, hai ragione.
 Andiamocene da qui!","咦？　之後再說明？　對、對喔，是這樣沒錯。
 趁現在快逃吧～～～！！！",,"예? 설명은 나중에? 네, 네, 그렇군요.
 이틈에 도망치죠~~~!!!","Hä? Das können wir später besprechen? Ja,
 stimmt. Nichts wie weg hier!"
 47,2020,,"Dopo essere usciti dal seminterrato, siamo rimasti nei
 paraggi dell'entrata per un po', nella speranza di
-riprendere la nostra ricerca di Sig. Navit.","總而言之……我們逃出了地下室，
+riprendere la nostra ricerca del Sig. Navit.","總而言之……我們逃出了地下室，
 之後也暫時在入口附近看守著，
 想要找出NAVIT──",,"어쨌든……지하실에서 빠져나온 우리는
 그 후 한동안 입구 근처에서 내빗씨를
@@ -113,7 +113,7 @@ muss auf der anderen Seite dieser Tür liegen."
 생각하고 있지만――",Inzwischen ist es mir fast schon egal. Wobei ...
 52,7248,,"(*sussurro*) ""Se scavi più a fondo, sei un uomo morto.""",“你繼續牽扯下去，可會沒命的……”,,"""이 이상 관여하려 들면 목숨은 없다……(가성)""","(*pfeifend*) „Wenn du weiter 
 nachbohrst, bist du tot.“"
-53,2020,,Nulla riguardo a Sig. Navit ha senso.,NAVIT可疑的地方太多了。,,확실히 내빗씨에게는 수상한 점이 많다,"Die ganze Geschichte um Navit-san ergibt keinerlei
+53,2020,,Nulla riguardo al Sig. Navit ha senso.,NAVIT可疑的地方太多了。,,확실히 내빗씨에게는 수상한 점이 많다,"Die ganze Geschichte um Navit-san ergibt keinerlei
 Sinn."
 54,2020,,"Le performance, lo stare completamente fermi,
 quella minaccia sinistra, come ha palpato quel tipo...","先是打扮顯眼，又是紋風不動，
@@ -127,11 +127,11 @@ Drohung, wie er diesen Typen begrapscht hat ..."
 più vedere.",我有種預感──NAVIT再也不會出現在我們面前了。,,"이제 두 번 다시――내빗씨가 우리 앞에 나타날 일은 없다.
 그런 예감이 든다","Ich habe so eine Ahnung, dass Navit-san sich nie
 wieder zeigen wird."
-57,2020,,"Forse ho assistito alla nascita di una nuova leggenda metropolitana.","我說不定……
+57,2020,,Forse ho assistito alla nascita di una nuova leggenda metropolitana.,"我說不定……
 見到了新的都市傳說誕生的瞬間。",,"나는 새로운 도시전설…
 그 탄생의 순간에 입회한 건지도 모른다","Vielleicht bin ich Zeuge der Geburt einer neuen
 Großstadtlegende geworden."
-58,2020,,"O sarebbe più accurato dire che ho giocato
+58,2020,,"O sarebbe più accurato dire che ho avuto
 un ruolo nella sua nascita.","不對……
 不只這樣，我說不定還幫了一把。",,"아니……
 그 정도가 아니라 탄생에 힘을 빌려주고 만 것은 아닐까","Oder besser gesagt habe ich zu ihrer Entstehung
