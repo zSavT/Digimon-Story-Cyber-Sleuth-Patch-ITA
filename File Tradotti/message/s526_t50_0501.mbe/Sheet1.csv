@@ -1,6 +1,6 @@
 ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
-1,3045,,"Quindi ha usato le chiavi di backdoor per gli account che i
-Demons hanno raccolto per hackerare tutte quelle persone?","也就是說，犯人是擅自運用
+1,3045,,"Quindi ha usato le chiavi di accesso backdoor degli account
+raccolti dai Demons per hackerare tutte quelle persone?","也就是說，犯人是擅自運用
 惡魔亂舞收集的帳號，並用
 後門鑰匙來入侵這麼多人的嗎？",,"즉, 그 녀석은 데몬즈가 모아들인
 계정 백도어 키를 멋대로 써서
@@ -30,8 +30,8 @@ Idiot hat alles wegen eines Konzerts preisgegeben."
 7,2020,,...,……,,……,...
 8,3007,,L'aggiornamento di sicurezza sarà attivo tra dieci minuti.,再過十分鐘，就要進行安全措施的升級了。,,앞으로 10분 정도 있으면 보안 업데이트가 실행된다,Das Sicherheitsupdate geht in zehn Minuten live.
 9,3046,,E nessuno ha idea che stia succedendo.,任何人都不知道，祕密地進行啊。,,아무도 모르게 극비리에…로군요,"Und niemand hat eine Ahnung, dass es geschieht."
-10,3007,,"Dovresti esserne felice. Nessuno sarà più in grado di sfruttare
-quella backdoor.","龍司啊，你別再計較了啦。
+10,3007,,"Dai, Ryuji, non prendertela troppo. In ogni caso,
+quella backdoor non potrà più essere utilizzata.","龍司啊，你別再計較了啦。
 不管怎麼說，那個後門鑰匙已經不能用了。",,"어이 류지. 너무 괴롭히진 말아다오.
 어찌됐든 이제 그 백도어는 사용할 수 없어","Ihr solltet euch freuen. Diese Hintertür wird
 niemand mehr missbrauchen können."
@@ -50,7 +50,7 @@ herkamen."
 14,3007,,Un altro caso è chiuso.,這樣就算是結束了吧。,,이걸로 한 건 해결이라는 게 되나,Damit ist wieder ein Fall abgeschlossen.
 15,3045,,Però mi dispiace per Kumi...,但是，那位偶像感覺好可憐喔。,,하지만 그 아이돌 애는 가엾었어,Aber Kumi tut mir leid.
 16,2020,,?,？,,?,?
-17,3045,,"Il suo concerto è dovuto essere interrotto e ha perso una fan.","那天的演唱會中止了，
+17,3045,,"Il suo concerto è stato interrotto e ha perso una fan.","那天的演唱會中止了，
 歌迷也少了一個人啊。",,"그 날 라이브도 중지되어버렸고
 팬도 한명 줄어버렸잖아","Ihr Konzert wurde abgebrochen und sie hat einen
 Fan verloren."

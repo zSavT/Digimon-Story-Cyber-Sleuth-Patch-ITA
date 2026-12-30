@@ -1,4 +1,4 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 100,4888,,"Ooh, questo posto sembra carino! *bava*","這間店的東西感覺好好吃哦……
 我口水都流下來了。",,"이 가게 맛있어 보이네…
 츄르르르릅","Ach, hier ist es aber nett! *Sabber*"
@@ -113,7 +113,7 @@ ma ho deciso di lasciare la cosa ai vostri giovani stomaci.","其實我本來也
 이건 청년들의 위장에 맡기도록 하지","Eigentlich würde ich gern mitkommen, aber ich habe
 beschlossen, das euren jungen Bäuchen zu
 überlassen."
-252,3006,,"Goditi i migliori ristoranti gourmet di Nakano!",去好好享受中野的美食吧。,,나카노의 미식 투어를 만끽하고 오도록,"Viel Spaß mit den besten Gourmet-Restaurants in
+252,3006,,Goditi i migliori ristoranti gourmet di Nakano!,去好好享受中野的美食吧。,,나카노의 미식 투어를 만끽하고 오도록,"Viel Spaß mit den besten Gourmet-Restaurants in
 Nakano!"
 301,3005,,"Quindi, i tre ristoranti in cui andremo sono un ristorante cinese,
 un ristorante di sushi e una sala da tè.","要調查的店家有三間，
@@ -209,7 +209,7 @@ mit gebratenen Pilzen und Ei!"
 我們快走吧。",,"어이, 왜 그래
 …빨리 가자","He, was soll das?
 ... Los, gehen wir!"
-373,3002,,"Uh, sì..",喔、好……,,"으, 응…","Äh, ja ..."
+373,3002,,"Uh, sì...",喔、好……,,"으, 응…","Äh, ja ..."
 451,3002,,"Arrivo, arrivo!
 Il ristorante di sushi è il prossimo!
 SSSUUUUSSSSHHHHHIIIII!!!","來啦來啦來啦！　壽司店！
@@ -322,7 +322,7 @@ Era assolutamente delizioso!","呼啊——吃得好飽哦！
 果然很好吃呢！",,"후아아―― 엄청 먹었다!
 역시 맛있었네!","Uff! Ich bin so voll!
 Das war superlecker!"
-482,3005,,"Mmmm...quindi questo è quello che è un ristorante di sushi costoso...",嗯……這就是非迴轉壽司的實力嗎……,,그래… 이게 돌지 않는 초밥의 실력인가…,"Mmmh ... So ist das also in einem teuren
+482,3005,,Mmmm...quindi questo è quello che è un ristorante di sushi costoso...,嗯……這就是非迴轉壽司的實力嗎……,,그래… 이게 돌지 않는 초밥의 실력인가…,"Mmmh ... So ist das also in einem teuren
 Sushi-Restaurant ..."
 483,3002,,Ehm? Tu...,咦？　我看你果然……,,어라? 너 역시…,Was? Du ...
 484,3005,,"...Tu, non hai mai saputo di cosa stavi parlando, vero!?","這、這不重要啦，
@@ -449,7 +449,7 @@ La scelta di cibi nel menu è molto ampia...","令人震驚的價格與味道…
 그리고 지나치게 폭넓은 라인업…","Ich bin überrascht, wie günstig und lecker das
 war. Die Auswahl an Gerichten auf der
 Speisekarte war sehr vielfältig ..."
-573,3005,,"Proprio quello che ci si aspetterebbe da un ristorante di Nakano.",真不愧是中野的店家啊。,,과연 나카노의 가게라는 느낌이네,"Wie man es von einem Restaurant in Nakano
+573,3005,,Proprio quello che ci si aspetterebbe da un ristorante di Nakano.,真不愧是中野的店家啊。,,과연 나카노의 가게라는 느낌이네,"Wie man es von einem Restaurant in Nakano
 erwartet."
 574,3002,,"Sì! Sembra che questo posto
 abbia molti clienti abituali!","嗯！

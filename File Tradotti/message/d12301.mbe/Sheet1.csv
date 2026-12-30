@@ -1,15 +1,15 @@
-﻿ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
+ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
 0,2000,,(Sembra una stazione di controllo...),（……這好像就是控制終端）,,(…이게 제어 단말인 듯하다),(Sieht wie eine Kontrollstation aus ...)
 1,2000,,"(Dovrei hackerarlo e controllare se ci sono
 problemi con il sistema di alimentazione.)",（……入侵終端，調查電源系統有無異常吧）,,"(단말에 해킹을 걸어서 전원 시스템에
  이상이 없는지 조사해보자)","(Ich sollte sie hacken und nachsehen, ob es
 Probleme mit der Stromversorgung gibt.)"
-2,2000,,"(Non c'è niente di sbagliato in questa
+2,2000,,"(Non c'è niente che non va in questa
 stazione. L'anomalia deve provenire da un'altra stazione.)","（……這台終端正常運作著。
 　看來異常原因，不是這台終端）",,"(…이 단말은 정상적으로 동작하고 있다.
  이상의 원인은 이 단말이 아닌 것 같다)","(Mit dieser Station ist alles in Ordnung.
 Die Anomalie muss einen anderen Ursprung haben.)"
-3,2000,,(Non c'è niente di sbagliato in questa stazione.),（……這台終端也正常運作著）,,(…이 단말도 정상적으로 동작하고 있다),(Mit dieser Station ist alles in Ordnung.)
+3,2000,,(Non c'è niente che non va in questa stazione.),（……這台終端也正常運作著）,,(…이 단말도 정상적으로 동작하고 있다),(Mit dieser Station ist alles in Ordnung.)
 4,2000,,(Dovrei dare un'occhiata alle altre stazioni.),（調查剩下的終端吧）,,(남은 단말도 조사해보자),(Ich sollte mir die anderen Stationen ansehen.)
 100,2000,,Sento molta energia elettrica vorticare qui intorno.,感覺到這邊有巨大電氣能源在旋轉。,,부근의 거대한 전기 에너지가 소용돌이치는 것이 느껴진다,Hier fließt jede Menge elektrische Energie.
 101,2000,,"Questa deve essere la sicurezza del server della Centrale

@@ -1,5 +1,5 @@
 ID,Speaker,Japanese,English,Chinese,EnglishCensored,Korean,German
-1,3045,,Buon lavoro. Deve essere finita adesso?,辛苦了，剛才的是最後一位對吧？,,수고했어. 지금 상대가 마지막이지?,"Gute Arbeit. Jetzt ist es bestimmt vorbei, oder?"
+1,3045,,"Ottimo lavoro. Quello di prima era l'ultimo, giusto?",辛苦了，剛才的是最後一位對吧？,,수고했어. 지금 상대가 마지막이지?,"Gute Arbeit. Jetzt ist es bestimmt vorbei, oder?"
 2,3045,,"A proposito, non credo di aver ancora mangiato.","啊、說起來……
 今天好像還沒吃東西。",,"아, 그러고 보니……
 오늘 밥 안 먹은 것 같은데","Übrigens, ich glaube, ich habe noch nicht
@@ -13,9 +13,8 @@ eben. Man kann welche am Automaten kaufen."
 5,3045,,Mangio anche gli snack del bar. Sai. Cioccolato.,"還有，我也會吃店裡的零食喔。
 像是巧克力。",,그리고 가게에 있는 과자도 먹어. 초코 같은 거,"Ich esse auch die Snacks aus dem Café. Du weißt
 schon. Schokolade."
-6,3045,,"Ho un pasto più sostanzioso la sera, ma
-solo quando mio fratello o Chitose me lo portano nella mia
-stanza.","偶爾晚餐會吃的比較正常喔。
+6,3045,,"Ho un pasto più sostanzioso la sera, ma solo
+quando mio fratello o Chitose me lo portano nella mia stanza.","偶爾晚餐會吃的比較正常喔。
 但只有在哥哥或是千歲拿食物到我房間的時候喔。",,"저녁은 좀 더 제대로 된 걸 먹을 때도 있어.
 오빠나 치토세가 방으로 가져다 줄 때만 말이지","Abends esse ich eine vollwertige Mahlzeit, aber
 nur, wenn mein Bruder oder Chitose sie mir aufs
@@ -30,8 +29,8 @@ Sei a corto di soldi?","平常就要好好吃飯呀
 Das klingt, als sei es nicht genug.
 Bist du knapp bei Kasse?"
 8,3045,,"Non sono affari tuoi, veramente.",……這跟你沒有關係吧。,,"……별로, 너랑 상관없잖아",Das geht dich wirklich nichts an.
-9,3045,,"Se mangio troppo, mi sento davvero lento e
-male. È la quantità giusta per me.","吃太飽的話，身體反而會變很重，
+9,3045,,"Se mangio troppo, mi sento davvero lento e male.
+È la quantità giusta per me.","吃太飽的話，身體反而會變很重，
 身體狀況也會變差。那樣的話剛剛好啦。",,"너무 먹었다간 오히려 몸이 무거워져서 상태가
 안 좋아지니까 그 정도가 딱 좋거든","Wenn ich zu viel esse, fühle ich mich schlapp und
 mir wird übel. Die Menge reicht genau für mich."
@@ -55,21 +54,22 @@ Jeder ist anders."
 13,3045,,Non credo. Per me è abbastanza.,"沒什麼，我從來就沒想過目前吃的份量不夠。
 對我很充足了喔。",,"딱히 지금 식사로 부족하다고 생각한 적 없어.
 충분해",Ich glaube nicht. Mir reicht es.
-14,3045,,"Se mangio troppo, mi sento davvero male. Questa è la quantità giusta per me.","吃太多的話，身體反而會變差。
+14,3045,,"Se mangio troppo, mi sento davvero male.
+Questa è la quantità giusta per me.","吃太多的話，身體反而會變差。
 對我來說，那份量剛剛好。",,"오히려 너무 많이 먹으면 반대로 상태가 안 좋아져.
 나한텐 딱 적절한 양이야","Wenn ich zu viel esse, wird mir sehr unwohl.
 Die Menge reicht genau für mich."
-15,3045,,"E gelatine e barrette energetiche sono comode. Posso
-prenderle al bar, quindi raramente ho bisogno di
-lasciare la mia stanza.","而且，果凍餅乾單手就能吃了吧？
+15,3045,,"E gelatine e barrette energetiche sono comode.
+Posso prenderle al bar, quindi raramente ho bisogno
+di lasciare la mia stanza.","而且，果凍餅乾單手就能吃了吧？
 在店裡就能拿到，也幾乎可以不用離開房間。
 很多方面上都很便利喔。",,"게다가 젤리나 쿠키는 한 손으로 먹을 수 있잖아?
 가게에서 입수할 수 있어서 방에서 거의 안 떨어져도
 되니까 이래저래 편리하거든","Außerdem sind Desserts und Müsliriegel
 praktisch. Ich bekomme sie im Café, also muss ich
 mein Zimmer kaum verlassen."
-16,3045,,"Pensi che mangi così perché non ho abbastanza
-soldi? Non essere maleducato.","該不會，是因為家裡的錢不夠用，
+16,3045,,"Pensi che mangi così perché non ho abbastanza soldi?
+Non essere maleducato.","該不會，是因為家裡的錢不夠用，
 只能吃那樣子的食物。
 你是正在想這種失禮的事嗎？",,"혹시 집에 돈이 부족해서 그런 식사를
 할 수밖에 없다던가 하는 무례한 생각을 하고 있어?","Glaubst du, ich ernähre mich so, weil ich nicht
